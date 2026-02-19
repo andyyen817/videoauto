@@ -1,0 +1,51 @@
+{
+  "creator_info": {
+    "user_id": "5c1904d00000000005014d35",
+    "nickname": "TMRW",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/6296251ffe3a34604547a4a0.jpg?imageView2/2/w/360/format/webp",
+    "description": "气候报道，独立声音，公共对话",
+    "follows": 0,
+    "fans": 2214,
+    "interaction": 13404,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T13:01:07.390Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "6788c35200000000190140c6",
+        "title": "黑科技海绵：让微塑料无处可逃！",
+        "desc": "🧩 微塑料，通常是指直径小于5毫米的塑料颗粒，它们无处不在，已经成为全球高度关注的环境问题。由于塑料垃圾的大量堆积，这些微小的颗粒将在未来数百年持续分散于陆地、水体环境各处，对生态系统和人类健康造成威胁。\n\t\n🧩 近日，武汉大学邓红兵教授团队联合华中科技大学周雪教授团队，基于“以废治废”的绿色理念，研发出一种新型全生物质纤维海绵，不仅能高效吸附水中99.8%的微塑料，还可重复使用、生物降解，为微塑料污染治理提供了全新方案。相关研究成果已在《Science Advances》《Advanced Functional Materials》等国际顶尖期刊发表，引发了广泛关注。\n\t\n🧩 这款“黑科技”海绵的核心材料由废弃乌贼骨提取的甲壳素和棉花制成，呈多孔结构，表面具备丰富的官能团，通过多层次的相互作用（物理拦截、静电吸引和多种分子间相互作用），能够有效捕获来自食品包装、纺织品等工业产品中的多种微塑料。\n\t\n🧩 更让人期待的是，这种海绵的生产过程简单、成本低廉，具有大规模工业化生产的潜力。邓红兵教授表示，这类生物质材料不仅是解决微塑料污染的高效方案，还能应用于家庭净水器、洗衣机或洗碗机等过滤装置，从日常生活中减少微塑料的排放。\n\t\n🧩 这一突破性研究，不仅体现了中国科研团队在微塑料治理领域的创新实力，也为全球生态环境保护注入了新的希望。这种简单、高效且环保的技术方案，将在未来为我们的蓝色星球带来更多绿色可能。\n#今天绿什么[话题]# #微塑料[话题]# #武汉大学[话题]# #华中科技大学[话题]# #全生物质纤维海绵[话题]# #科研创新[话题]# #绿科技[话题]# #黑科技[话题]# #塑料污染[话题]#",
+        "create_time": 1737016146000,
+        "user_id": "5c1904d00000000005014d35",
+        "nickname": "TMRW",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/6296251ffe3a34604547a4a0.jpg",
+        "ip_location": "",
+        "liked_count": "38",
+        "collected_count": "29",
+        "comment_count": "0",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/6788c35200000000190140c6",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 0,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T13:01:07.390Z"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "creator_info": {
+    "user_id": "62d41519000000000303e098",
+    "nickname": "用拉曼光谱看世界",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31q6eitdb00005omk2kcgvo4olpdh7vg?imageView2/2/w/360/format/webp",
+    "description": "让微观世界，开口说话。\n对全定量显微拉曼成像感兴趣的可🔗我们。\n全定量拉曼分析检测/4D药物代谢可视化/无标记生物样品成像",
+    "follows": 77,
+    "fans": 358,
+    "interaction": 2920,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      },
+      {
+        "name": "江苏无锡",
+        "tagType": "location"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T03:08:05.771Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "696f534c000000001a01c6c8",
+        "title": "误判警报！我们检测的微塑料可能不是塑料！",
+        "desc": "最近看到一篇超硬核的研究，彻底颠覆了我对微塑料检测的认知！原来科学家们在生物组织中找到的\"微塑料\"，很可能是一场美丽的误会\n\t\n🌟光谱法的\"误判陷阱\"\n原来常用的红外光谱在检测时会遇到大麻烦！生物样本中的水分会强烈吸收红外线，就像给微塑料信号盖上了一层\"毛玻璃\"，根本看不清楚\n更可怕的是，生物体内的蛋白质、脂肪等物质的化学信号和塑料超级像！仪器经常会把它们搞混，导致假阳性结果。\n💡荧光染料的\"假戏真做\"\n常用的尼罗红染料虽然能发光，但它可不是专门识别塑料的！生物组织中的脂滴、蛋白聚集体也会被染色，虽然最后看起来都很不错，但根本不是真相！\n\t\n🔬三维拉曼成像的\"反转剧情\"\n最震撼的是最新研究！科学家用超厉害的三维拉曼成像检查贻贝组织，发现所谓的\"内化微塑料\"信号，很可能只是生物自身的矿物质或蛋白沉积物！\n这意味着什么？我们以为微塑料能轻松穿透生物屏障进入组织，这个结论可能要重新审视了！\n\t\n✨受激拉曼成像为什么靠谱？\n1️⃣ 水分干扰小：和FTIR不同，水是弱拉曼散射体，测含水生物样本时背景干扰大幅降低\n2️⃣ 空间分辨率高：能达到1μm甚至300nm，可以直接“看到”微塑料在组织中的具体位置\n3️⃣ 三维成像能力：能实现立体定位，区分真正内化的微塑料和表面吸附的颗粒\n如果您对拉曼成像检测感兴趣的话，可以🔗我们，欢迎大家一起讨论🤓\n#拉曼光谱检测[话题]# #拉曼光谱[话题]# #科研[话题]# #检测[话题]# #微塑料[话题]# #生物实验[话题]# #sci[话题]# #微塑料检测[话题]# #三维成像[话题]# #生信分析[话题]#",
+        "create_time": 1768910477000,
+        "user_id": "62d41519000000000303e098",
+        "nickname": "用拉曼光谱看世界",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31q6eitdb00005omk2kcgvo4olpdh7vg",
+        "ip_location": "",
+        "liked_count": "708",
+        "collected_count": "411",
+        "comment_count": "174",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/696f534c000000001a01c6c8",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "69742e28000000000c00a6f2",
+          "content": "A physical chemistry lens on environmental\nnanoplastics analysis challenges. Part II: detection\ntechniques– principles, limitations and future\ndirections",
+          "create_time": 1769221672000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "3",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69737c7100000000060331b1",
+          "content": "洗吧，也不知道又碰到谁的蛋糕了。几十年前还是吸烟有益健康呢[捂脸R]",
+          "create_time": 1769176178000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "日本",
+          "like_count": "283",
+          "sub_comment_count": "17"
+        },
+        {
+          "comment_id": "697558d7000000000f01a3dd",
+          "content": "我师兄研究微塑料的，这个要是属实，我估计他天都塌了[doge]",
+          "create_time": 1769298135000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "黑龙江",
+          "like_count": "15",
+          "sub_comment_count": "4"
+        },
+        {
+          "comment_id": "6971e14b00000000090362ff",
+          "content": "一点都不美丽的误会，还我购物塑料袋，还我塑料吸管[生气R]",
+          "create_time": 1769070924000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "马来西亚",
+          "like_count": "329",
+          "sub_comment_count": "25"
+        },
+        {
+          "comment_id": "6979e0c2000000000f00f33c",
+          "content": "其实微塑料也没想象中那么难管。垃圾发电厂+泡沫塑料管制+一次性塑料餐盒管制，这就够了\n\n\n东南亚小国烧熔回收非热塑塑料，泡沫箱乱丢以至入海，这俩管一下，微塑料的增加量能少很多。还有就是个人使用的泡沫塑料餐盒。\n所以说，主要还是加热和泡沫塑料的问题，就这俩管一下就行了。其他塑料不太会变成微塑料，毕竟硬嘛，在垃圾场风化还是要很长时间的。实在不行，烧了就解决了。",
+          "create_time": 1769595074000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "福建",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6973568a000000000800e698",
+          "content": "相关课题的环境人要抠脑壳了，我们院儿就有老师研究这个，这咋整，他现在应该都四十多了，要另起炉灶的话也太惨了，",
+          "create_time": 1769166475000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "65",
+          "sub_comment_count": "14"
+        },
+        {
+          "comment_id": "69777e3e000000001d00e159",
+          "content": "那现在垃圾能烧了，微塑料不进入人体了，我的饮料能不能给我配个正经的塑料吸管[笑哭R]",
+          "create_time": 1769438782000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6976b7c300000000090229b4",
+          "content": "现代科技都发展到显微镜可以看到分子层面的东西了，竟然在人体中寻找微塑料这种事还出岔子。",
+          "create_time": 1769387971000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6973a684000000000800fb47",
+          "content": "其实有时候可以用简单的逻辑推理就能导出具有实用价值的结论，塑料广泛出现在生活中的各个角落已经半个世纪之久（至少西方是），如果微塑料真的是一个重大健康隐患，早就会通过种相关数据明显显现出来了",
+          "create_time": 1769186948000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "4",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "69735ad9000000000f00cf3b",
+          "content": "这篇文章说的是纳米塑料吧，尺度比微塑料还小三个数量级，这篇文章讲的就是微塑料的检测方法在纳米塑料领域不好用",
+          "create_time": 1769167578000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "英国",
+          "like_count": "31",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "69737761000000000400187a",
+          "content": "这篇文章的原文题目是啥",
+          "create_time": 1769174882000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "6970d6600000000008030232",
+          "content": "所以现在公认的微塑料检测方法是哪些？",
+          "create_time": 1769002593000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "8",
+          "sub_comment_count": "7"
+        },
+        {
+          "comment_id": "6973491b0000000006009dd4",
+          "content": "那么塑料被代谢还是排除体外？塑料会对身体引起炎症反应吗？",
+          "create_time": 1769163036000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "澳大利亚",
+          "like_count": "5",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "69742e88000000000600ae9a",
+          "content": "那不还是不能证明没有微塑料嘛",
+          "create_time": 1769221769000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "4",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "6973589b000000000c00b7fd",
+          "content": "主要是欧洲一些文章写的一团乱麻[汗颜R]，UQ研究所已经去欧洲去说这个问题都吵起来了。 微塑料确实存在，但是没有那么夸张[汗颜R]。该禁用塑料还是要禁用的谢谢",
+          "create_time": 1769167003000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "澳大利亚",
+          "like_count": "13",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69740df70000000005031632",
+          "content": "检测方法局限会出现假阳性，不是说不存在微塑料。举个极端例子：检测黄金纯度99.99，有0.01的误差； 0.01虽可能不是金，但你手上纯度99.99的黄金是真的值钱",
+          "create_time": 1769213431000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "德国",
+          "like_count": "4",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6971ee16000000001803a44d",
+          "content": "做相关研究的赶紧发 时间不多了[偷笑R]",
+          "create_time": 1769074199000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "48",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69736061000000000800cdcf",
+          "content": "典中典嘛，传统产业红海了怎么办，写论文嘛，搞出个蓝海，然后蓝花又变红海了怎么办，再写篇论文把原来的否定了，原来的红海已经是蓝海了，再分流一部分回去就好[偷笑R]不就是之前犹太人的那句话话嘛，“做生意不是卖给人们需要的东西而是让别人觉得他们需要这些东西然后再卖给他们”[偷笑R]",
+          "create_time": 1769168993000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "15",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6974e9490000000005039c03",
+          "content": "测啥子测，直接研究间接作用",
+          "create_time": 1769269577000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "山东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6971f9a4000000000b037df9",
+          "content": "看，顶级科学家也可能捅娄子，所以别害怕",
+          "create_time": 1769077157000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "23",
+          "sub_comment_count": "2"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 20,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T03:08:05.771Z"
+  }
+}

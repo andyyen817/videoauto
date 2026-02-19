@@ -1,0 +1,48 @@
+{
+  "marketingTitle": "微塑料对人体的影响",
+  "marketingDirection": "产品介绍",
+  "targetDuration": 30,
+  "targetPlatform": "douyin",
+  "matchedMaterials": [
+    {
+      "id": 8,
+      "path": "data\\projects\\微塑料\\segments\\segment_008.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_008_thumb.jpg",
+      "duration": 10,
+      "startTime": 70,
+      "endTime": 80,
+      "similarity": 0.88,
+      "primaryTag": "包装展示",
+      "suggestedOrder": 1,
+      "role": "opening"
+    },
+    {
+      "id": 10,
+      "path": "data\\projects\\微塑料\\segments\\segment_010.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_010_thumb.jpg",
+      "duration": 10,
+      "startTime": 90,
+      "endTime": 100,
+      "similarity": 0.8,
+      "primaryTag": "产品展示",
+      "suggestedOrder": 2,
+      "role": "body"
+    },
+    {
+      "id": 1,
+      "path": "data\\projects\\微塑料\\segments\\segment_001.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_001_thumb.jpg",
+      "duration": 10,
+      "startTime": 0,
+      "endTime": 10,
+      "similarity": 0.76,
+      "primaryTag": "产品展示",
+      "suggestedOrder": 3,
+      "role": "closing"
+    }
+  ],
+  "gaps": [],
+  "totalMatchedDuration": 30,
+  "totalGapDuration": 0,
+  "coverageRate": 100
+}

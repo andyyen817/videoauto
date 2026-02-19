@@ -1,0 +1,63 @@
+{
+  "creator_info": {
+    "user_id": "56962e846a6a696165c3de91",
+    "nickname": "Jsjshdh",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rkmg6g03200454p0dn89nkhj8m9608?imageView2/2/w/360/format/webp",
+    "description": "还没有简介",
+    "follows": 20,
+    "fans": 181,
+    "interaction": 5176,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T12:59:20.995Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "696de11a000000000e03c265",
+        "title": "科学界上演年度“打假”大戏",
+        "desc": "过去几年，你是不是也经常被这样的新闻吓到？\n“微塑料入侵人类大脑”\n“血液心脏里都发现了塑料”\n“胎盘100%检出，危及下一代”\n这些研究可都发表在《Nature Medicine》、《新英格兰》这些顶级期刊上，想不信都难！全球恐慌直接拉满。\n但！2026年开年，英国《卫报》一篇调查报道直接扔出一颗💣：这些轰动全球的研究，正被科学家们猛烈质疑！\n一些专家甚至直言：“微塑料进入大脑的论文就是个笑话。”\n\t\n🤔 到底发生了什么？\n原来，很多研究可能犯了“指脂为塑”的乌龙错误！\n检测技术有bug 🔬：很多研究用的检测方法（Py-GC-MS）有个致命缺陷——人体组织里的脂肪在高温分解时，产生的信号和某些塑料（如聚乙烯PE）一模一样！也就是说，测出来的“塑料”，很可能只是你身体自带的脂肪。\n污染控制不到位 🧫：手术室里全是塑料器械，但一些研究（比如那篇说微塑料增加心脏病风险的文章）居然没有测试空白对照样本，无法排除检测到的塑料是来自手术环境还是病人体内。\n结论太夸张 📈：有专家指出，研究中报告的、尺寸较大的微塑料颗粒（几到几十微米），从生物学角度看，基本不可能穿过屏障进入血液和脏器。真正能进入的应该是纳米级颗粒，但现有技术又很难测准。\n简单说就是：方法不严谨，结论可能全错。\n\t\n那科学家们到底用什么技术，才能真正“看清”微塑料呢？拉曼光谱（Raman） 就是当前最受瞩目的王牌技术之一。\n✨ 拉曼光谱为什么被寄予厚望？\n简单说，它的原理和那些出问题的“热解法”完全不同：\n原理不同：它不破坏样品，而是用激光照射样品，分析散射光的“指纹谱”。每种物质（塑料、脂肪、蛋白质）的分子振动谱都是独一无二的，就像人的指纹。\n关键优势：正因为看的是“分子指纹”，所以能从根本上区分塑料和生物组织（如脂肪），极大避免了“指脂为塑”的乌龙。它不仅能判断“是不是塑料”，还能精确识别塑料类型（是PE、PP还是PS）。\n#拉曼[话题]# #医学[话题]# #科研学习[话题]# #生物医学科研[话题]# #细胞实验[话题]#",
+        "create_time": 1768808730000,
+        "user_id": "56962e846a6a696165c3de91",
+        "nickname": "Jsjshdh",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31rkmg6g03200454p0dn89nkhj8m9608",
+        "ip_location": "",
+        "liked_count": "8",
+        "collected_count": "5",
+        "comment_count": "2",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/696de11a000000000e03c265",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "69716c3c0000000018020588",
+          "content": "@暗中观察 我觉得师兄的研究要凉",
+          "create_time": 1769040956000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "1",
+          "sub_comment_count": "1"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 1,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T12:59:20.995Z"
+  }
+}

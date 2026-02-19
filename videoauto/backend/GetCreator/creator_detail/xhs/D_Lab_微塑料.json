@@ -1,0 +1,46 @@
+{
+  "creator_info": {
+    "user_id": "6889cdba000000002900bf60",
+    "nickname": "D Lab",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ksh4ebl2o005q49pmta9fr02djrhdg?imageView2/2/w/360/format/webp",
+    "description": "Digital Art & Interaction",
+    "follows": 5,
+    "fans": 2037,
+    "interaction": 15486,
+    "notes_count": 1,
+    "tags": [],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T12:59:17.115Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "68bb003e000000001b0369eb",
+        "title": "RCA未来设计｜植入人工器官清除体内的微塑料",
+        "desc": "▪️RCA皇艺\n▪️Design Futures (MDes)设计未来\n▪️Hanna Park\n\t\n「Plastic Entanglement」\n\t\n如果未来我们必须植入人工器官，才能清除体内的微塑料，会怎样？\n\t\n❔项目推演了几个可能的未来：\n-假如土壤和水被微塑料污染，自然农业不再可持续？我们只能依赖智能农业。\n-假如我们每天吸入的空气都带有微塑料？我们可能需要“升级”身体，植入人工器官。\n\t\n这个项目并不是把微塑料污染单纯视为“问题”，而是将其看作人类必须面对的人类世现象，并通过构建未来设想，迫使我们重新审视当下的处境与选择\n\t\n#DLab[话题]# #交互设计[话题]# #人机交互[话题]# #可持续性设计[话题]# #人工器官[话题]# #创新设计[话题]# #未来设计[话题]# #思辨设计[话题]# #皇艺[话题]# #未来自然主义[话题]#",
+        "create_time": 1757085758000,
+        "user_id": "6889cdba000000002900bf60",
+        "nickname": "D Lab",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ksh4ebl2o005q49pmta9fr02djrhdg",
+        "ip_location": "",
+        "liked_count": "83",
+        "collected_count": "60",
+        "comment_count": "0",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/68bb003e000000001b0369eb",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "video"
+      },
+      "comments": [],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 0,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T12:59:17.115Z"
+  }
+}

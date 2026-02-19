@@ -1,0 +1,96 @@
+{
+  "creator_info": {
+    "user_id": "5ff4101f0000000001008d29",
+    "nickname": "Simply Green简化环保生活",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/64f1b0feeb9757000165c223.jpg?imageView2/2/w/360/format/webp",
+    "description": "天然 | 环保 | 可持续小铺\n♻️分享环保生活小贴士\n💚让环保生活变得更简单轻松",
+    "follows": 55,
+    "fans": 11175,
+    "interaction": 42238,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T12:59:29.627Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "67eba8f8000000001c01486e",
+        "title": "食物中的微塑料，我们每天都在吃？",
+        "desc": "这是Sweet Sneak Studio拍摄的一组塑料食物照片，旨在提醒大家，微塑料已经悄悄进入我们的食物链。\n\t\n摄影师分享说：\"最终，微塑料会沿着食物链的到达顶端，最终出现在我们的餐桌上。“\n\t\n科学家还在啤酒、蜂蜜和海盐中发现了微塑料...\n\t\n我们的海洋和土地，不可避免地在被微塑料侵蚀，我们能做的只是减少这个情况的恶化…\n看到这类的环境现状，大家是什么心情？\n\t\n#我的环保习惯[话题]# #地球[话题]# #地球日[话题]# #看到环境恶化，我感觉[投票]#",
+        "create_time": 1743497464000,
+        "user_id": "5ff4101f0000000001008d29",
+        "nickname": "Simply Green简化环保生活",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/64f1b0feeb9757000165c223.jpg",
+        "ip_location": "",
+        "liked_count": "123",
+        "collected_count": "48",
+        "comment_count": "8",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/67eba8f8000000001c01486e",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "67ede6630000000012001275",
+          "content": "还有塑料衣服不能穿，生活里面不能有塑料……我可能更适合夏商西周，或者回到古埃及那儿生活……",
+          "create_time": 1743644259000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "4",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "67efb811000000001f000ba4",
+          "content": "为啥国外很多环保抗议，咱中国没有",
+          "create_time": 1743763473000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江西",
+          "like_count": "1",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "68904bcb000000002b01a2d9",
+          "content": "我们可以积极的做些什么",
+          "create_time": 1754287051000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67ebcf4d000000001f029f8e",
+          "content": "小撒表示已是鱼油品牌微塑料检测第1️⃣家[自拍R]",
+          "create_time": 1743507278000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "1",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 4,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T12:59:29.627Z"
+  }
+}

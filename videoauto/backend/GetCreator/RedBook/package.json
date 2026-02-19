@@ -1,0 +1,28 @@
+{
+  "name": "xhs-creator-collector",
+  "version": "1.0.0",
+  "description": "小红书创作者数据收集工具 - JavaScript版",
+  "type": "module",
+  "main": "get_creator_id.js",
+  "scripts": {
+    "start": "node get_creator_id.js",
+    "collect": "node get_creator_id.js",
+    "help": "node get_creator_id.js --help"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "crawler",
+    "creator",
+    "data-collection",
+    "playwright"
+  ],
+  "author": "MediaCrawler JS Implementation",
+  "license": "NON-COMMERCIAL LEARNING LICENSE 1.1",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

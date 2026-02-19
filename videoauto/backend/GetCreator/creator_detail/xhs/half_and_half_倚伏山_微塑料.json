@@ -1,0 +1,78 @@
+{
+  "creator_info": {
+    "user_id": "5f86e79c0000000001006265",
+    "nickname": "half and half 倚伏山",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31hr5lb1fj8505ns6sue08oj537k74i8?imageView2/2/w/360/format/webp",
+    "description": "平面设计师👩🏻‍🎨摄影、装置and交互艺术💭\n数字媒体学习ing♻️",
+    "follows": 149,
+    "fans": 1105,
+    "interaction": 24996,
+    "notes_count": 1,
+    "tags": [
+      {
+        "name": "北京朝阳",
+        "tagType": "location"
+      },
+      {
+        "name": "设计师",
+        "tagType": "profession"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T13:00:44.971Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "65f411d600000000120202c7",
+        "title": "♻️设计思维 | 从材料艺术-表达微塑料困境",
+        "desc": "✳️微塑料是一种在环境中普遍存在的微小颗粒，其尺寸小于5毫米🔎，现在人们每天平均会吸入多达7000个塑料微粒。\n🔷每六个月，摄入的塑料微粒就足以装满一只容量为125克的麦片碗😰，按这种“吃塑料”的速度，一个人十年内就会吃掉2.5公斤塑料，相当于吃掉了一只标准型号的塑料游泳圈☠。\n🔶塑料微粒存在于母乳、血液、肾脏等之中💉，在组织和器官中蓄积，对免疫系统和器官功能产生负面影响。我们已经被迫被塑料“重塑”，这不是将要发生，而是已成现实。\n📈作品借助塑料热缩技术，将废弃的不同材质的塑料袋进行热塑型，从而形成类似于血管的不同纹理结构🔺表达人类血管中已存的大量塑料，塑料“成为了”血管，我们将被塑料“重塑”，形成以肉体骨骼构架的“塑料芭比娃娃”。📢作品以此警醒现有的微塑料危害，号召采取积极的行动来减缓和遏制这一潜在的健康危机。♻️🔚\n\t\n#微塑料[话题]#  #环境污染[话题]#  #视觉传达[话题]#  #材料艺术[话题]#  #实验艺术[话题]#  #设计[话题]#",
+        "create_time": 1710497561000,
+        "user_id": "5f86e79c0000000001006265",
+        "nickname": "half and half 倚伏山",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31hr5lb1fj8505ns6sue08oj537k74i8",
+        "ip_location": "",
+        "liked_count": "137",
+        "collected_count": "107",
+        "comment_count": "2",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/65f411d600000000120202c7",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "video"
+      },
+      "comments": [
+        {
+          "comment_id": "667a6ffd00000000160254ab",
+          "content": "厉害",
+          "create_time": 1719300093000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6672862c000000002101e76c",
+          "content": "宝看下私信哦[玫瑰R]",
+          "create_time": 1718781484000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 2,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T13:00:44.971Z"
+  }
+}

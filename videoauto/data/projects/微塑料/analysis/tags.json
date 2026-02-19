@@ -1,0 +1,312 @@
+{
+  "taggedSegments": [
+    {
+      "id": 1,
+      "path": "data\\projects\\微塑料\\segments\\segment_001.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_001_thumb.jpg",
+      "duration": 10,
+      "startTime": 0,
+      "endTime": 10,
+      "tags": [
+        {
+          "label": "产品展示",
+          "confidence": 0.5
+        },
+        {
+          "label": "用户体验",
+          "confidence": 0.39
+        },
+        {
+          "label": "功能演示",
+          "confidence": 0.12
+        }
+      ],
+      "primaryTag": "产品展示"
+    },
+    {
+      "id": 2,
+      "path": "data\\projects\\微塑料\\segments\\segment_002.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_002_thumb.jpg",
+      "duration": 10,
+      "startTime": 10,
+      "endTime": 20,
+      "tags": [
+        {
+          "label": "配件展示",
+          "confidence": 0.78
+        },
+        {
+          "label": "产品展示",
+          "confidence": 0.24
+        },
+        {
+          "label": "包装展示",
+          "confidence": 0.14
+        }
+      ],
+      "primaryTag": "配件展示"
+    },
+    {
+      "id": 3,
+      "path": "data\\projects\\微塑料\\segments\\segment_003.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_003_thumb.jpg",
+      "duration": 10,
+      "startTime": 20,
+      "endTime": 30,
+      "tags": [
+        {
+          "label": "功能演示",
+          "confidence": 0.85
+        },
+        {
+          "label": "使用场景",
+          "confidence": 0.24
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.17
+        }
+      ],
+      "primaryTag": "功能演示"
+    },
+    {
+      "id": 4,
+      "path": "data\\projects\\微塑料\\segments\\segment_004.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_004_thumb.jpg",
+      "duration": 10,
+      "startTime": 30,
+      "endTime": 40,
+      "tags": [
+        {
+          "label": "功能演示",
+          "confidence": 0.53
+        },
+        {
+          "label": "真人出镜",
+          "confidence": 0.39
+        },
+        {
+          "label": "配件展示",
+          "confidence": 0.17
+        }
+      ],
+      "primaryTag": "功能演示"
+    },
+    {
+      "id": 5,
+      "path": "data\\projects\\微塑料\\segments\\segment_005.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_005_thumb.jpg",
+      "duration": 10,
+      "startTime": 40,
+      "endTime": 50,
+      "tags": [
+        {
+          "label": "功能演示",
+          "confidence": 0.6
+        },
+        {
+          "label": "环境展示",
+          "confidence": 0.22
+        },
+        {
+          "label": "配件展示",
+          "confidence": 0.2
+        }
+      ],
+      "primaryTag": "功能演示"
+    },
+    {
+      "id": 6,
+      "path": "data\\projects\\微塑料\\segments\\segment_006.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_006_thumb.jpg",
+      "duration": 10,
+      "startTime": 50,
+      "endTime": 60,
+      "tags": [
+        {
+          "label": "细节特写",
+          "confidence": 0.67
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.29
+        },
+        {
+          "label": "产品展示",
+          "confidence": 0.15
+        }
+      ],
+      "primaryTag": "细节特写"
+    },
+    {
+      "id": 7,
+      "path": "data\\projects\\微塑料\\segments\\segment_007.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_007_thumb.jpg",
+      "duration": 10,
+      "startTime": 60,
+      "endTime": 70,
+      "tags": [
+        {
+          "label": "细节特写",
+          "confidence": 0.52
+        },
+        {
+          "label": "使用场景",
+          "confidence": 0.39
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.17
+        }
+      ],
+      "primaryTag": "细节特写"
+    },
+    {
+      "id": 8,
+      "path": "data\\projects\\微塑料\\segments\\segment_008.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_008_thumb.jpg",
+      "duration": 10,
+      "startTime": 70,
+      "endTime": 80,
+      "tags": [
+        {
+          "label": "包装展示",
+          "confidence": 0.79
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.28
+        },
+        {
+          "label": "使用场景",
+          "confidence": 0.11
+        }
+      ],
+      "primaryTag": "包装展示"
+    },
+    {
+      "id": 9,
+      "path": "data\\projects\\微塑料\\segments\\segment_009.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_009_thumb.jpg",
+      "duration": 10,
+      "startTime": 80,
+      "endTime": 90,
+      "tags": [
+        {
+          "label": "使用场景",
+          "confidence": 0.56
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.24
+        },
+        {
+          "label": "真人出镜",
+          "confidence": 0.19
+        }
+      ],
+      "primaryTag": "使用场景"
+    },
+    {
+      "id": 10,
+      "path": "data\\projects\\微塑料\\segments\\segment_010.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_010_thumb.jpg",
+      "duration": 10,
+      "startTime": 90,
+      "endTime": 100,
+      "tags": [
+        {
+          "label": "产品展示",
+          "confidence": 0.61
+        },
+        {
+          "label": "功能演示",
+          "confidence": 0.2
+        },
+        {
+          "label": "配件展示",
+          "confidence": 0.13
+        }
+      ],
+      "primaryTag": "产品展示"
+    },
+    {
+      "id": 11,
+      "path": "data\\projects\\微塑料\\segments\\segment_011.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_011_thumb.jpg",
+      "duration": 10,
+      "startTime": 100,
+      "endTime": 110,
+      "tags": [
+        {
+          "label": "环境展示",
+          "confidence": 0.73
+        },
+        {
+          "label": "效果对比",
+          "confidence": 0.31
+        },
+        {
+          "label": "配件展示",
+          "confidence": 0.11
+        }
+      ],
+      "primaryTag": "环境展示"
+    },
+    {
+      "id": 12,
+      "path": "data\\projects\\微塑料\\segments\\segment_012.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_012_thumb.jpg",
+      "duration": 10,
+      "startTime": 110,
+      "endTime": 120,
+      "tags": [
+        {
+          "label": "环境展示",
+          "confidence": 0.76
+        },
+        {
+          "label": "包装展示",
+          "confidence": 0.28
+        },
+        {
+          "label": "细节特写",
+          "confidence": 0.17
+        }
+      ],
+      "primaryTag": "环境展示"
+    },
+    {
+      "id": 13,
+      "path": "data\\projects\\微塑料\\segments\\segment_013.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_013_thumb.jpg",
+      "duration": 8.476,
+      "startTime": 120,
+      "endTime": 128.476,
+      "tags": [
+        {
+          "label": "环境展示",
+          "confidence": 0.64
+        },
+        {
+          "label": "包装展示",
+          "confidence": 0.2
+        },
+        {
+          "label": "产品展示",
+          "confidence": 0.16
+        }
+      ],
+      "primaryTag": "环境展示"
+    }
+  ],
+  "tagDistribution": {
+    "产品展示": 15.4,
+    "使用场景": 7.7,
+    "细节特写": 15.4,
+    "环境展示": 23.1,
+    "包装展示": 7.7,
+    "配件展示": 7.7,
+    "功能演示": 23.1
+  }
+}

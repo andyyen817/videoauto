@@ -1,0 +1,363 @@
+@import "tailwindcss";
+
+/* Premium Enterprise Font Faces */
+@font-face {
+  font-family: 'FZ ShuiYun';
+  src: url('/fonts/FZShuiYun-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FZ ShuiYun';
+  src: url('/fonts/FZShuiYun-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FZ ShuiYun';
+  src: url('/fonts/FZShuiYun-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FZ ShuSong';
+  src: url('/fonts/FZShuSong.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FZ ShuiHei';
+  src: url('/fonts/FZShuiHei.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FZ HanZhen';
+  src: url('/fonts/FZHanZhen.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  /* Notion-Inspired Design System */
+
+  /* Primary Colors - Clean & Professional */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #dbeafe;
+
+  /* Neutral Palette - Notion Style */
+  --color-bg: #ffffff;
+  --color-bg-secondary: #fafafa;
+  --color-surface: #f7f7f5;
+  --color-surface-hover: #f1f1ef;
+  --color-border: #e9e9e7;
+  --color-border-light: #f1f1ef;
+  --color-divider: #e9e9e7;
+
+  /* Text Colors */
+  --color-text-primary: #37352f;
+  --color-text-secondary: #787774;
+  --color-text-tertiary: #9b9a97;
+  --color-text-quaternary: #c5c4c0;
+
+  /* Notion Colors */
+  --color-notion-bg: #ffffff;
+  --color-notion-surface: #f7f7f5;
+  --color-notion-surface-hover: #f1f1ef;
+  --color-notion-border: #e9e9e7;
+  --color-notion-border-light: #f1f1ef;
+  --color-notion-hover: #efefea;
+  --color-notion-active: #e3e3de;
+  --color-notion-text-primary: #37352f;
+  --color-notion-text-secondary: #787774;
+  --color-notion-text-tertiary: #9b9a97;
+  --color-notion-text-placeholder: #c5c4c0;
+  --color-notion-accent: #2563eb;
+  --color-notion-accent-hover: #1d4ed8;
+
+  /* Shadows - Subtle & Clean */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 8px 32px rgba(0, 0, 0, 0.16);
+  --shadow-notion: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+
+  /* Font Families */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--color-notion-text-primary);
+    background-color: var(--color-notion-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Notion-style scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(55, 53, 47, 0.16);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(55, 53, 47, 0.24);
+  }
+
+  /* Fix button text color */
+  button {
+    color: inherit;
+  }
+
+  /* Hide scrollbar utility */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Notion-Style Utility Classes */
+.notion-input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  background-color: var(--color-notion-surface);
+  border: 1.5px solid var(--color-notion-border);
+  border-radius: 0.375rem;
+  color: var(--color-notion-text-primary);
+  font-size: 0.9375rem;
+  transition: all 150ms ease;
+}
+
+.notion-input:hover {
+  border-color: var(--color-notion-text-tertiary);
+}
+
+.notion-input:focus {
+  outline: none;
+  border-color: var(--color-notion-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.notion-input::placeholder {
+  color: var(--color-notion-text-placeholder);
+}
+
+.notion-button {
+  padding: 0.625rem 1.25rem;
+  background-color: var(--color-notion-text-primary);
+  color: white;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 150ms ease;
+  border: none;
+  cursor: pointer;
+}
+
+.notion-button:hover {
+  background-color: var(--color-notion-text-secondary);
+  box-shadow: var(--shadow-md);
+}
+
+.notion-button:active {
+  transform: scale(0.98);
+}
+
+.notion-button-secondary {
+  padding: 0.625rem 1.25rem;
+  border: 1.5px solid var(--color-notion-border);
+  border-radius: 0.375rem;
+  color: var(--color-notion-text-primary);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  background-color: transparent;
+  transition: all 150ms ease;
+  cursor: pointer;
+}
+
+.notion-button-secondary:hover {
+  background-color: var(--color-notion-hover);
+  border-color: var(--color-notion-text-tertiary);
+}
+
+.notion-button-accent {
+  padding: 0.625rem 1.25rem;
+  background-color: var(--color-notion-accent);
+  color: white;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 150ms ease;
+  border: none;
+  cursor: pointer;
+}
+
+.notion-button-accent:hover {
+  background-color: var(--color-notion-accent-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.notion-card {
+  background-color: var(--color-notion-surface);
+  border-radius: 0.5rem;
+  border: 1.5px solid var(--color-notion-border);
+  transition: all 150ms ease;
+  cursor: pointer;
+}
+
+.notion-card:hover {
+  border-color: var(--color-notion-text-tertiary);
+  box-shadow: var(--shadow-md);
+}
+
+.notion-editable {
+  outline: none;
+  border-radius: 0.1875rem;
+  padding: 0.125rem 0.25rem;
+  margin: 0 -0.25rem;
+  cursor: text;
+  transition: background-color 150ms ease;
+}
+
+.notion-editable:hover {
+  background-color: rgba(55, 53, 47, 0.04);
+}
+
+.notion-editable:focus {
+  background-color: rgba(55, 53, 47, 0.06);
+}
+
+.notion-editable:empty:before {
+  content: attr(data-placeholder);
+  color: var(--color-notion-text-placeholder);
+}
+
+.notion-divider {
+  border-top: 1.5px solid var(--color-notion-border);
+  margin: 2rem 0;
+}
+
+.animate-in {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.45);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.1), transparent);
+  background-size: 1000px 100%;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: float 3s infinite ease-in-out;
+}

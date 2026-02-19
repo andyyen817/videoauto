@@ -1,0 +1,413 @@
+{
+  "creator_info": {
+    "user_id": "66925cf500000000030317fa",
+    "nickname": "Bryan Johnson",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/66bc1bf2971e301ce387c425.jpg?imageView2/2/w/360/format/webp",
+    "description": "“战胜死亡将会是人类最伟大的成就”\n科技驱动的永生探险家|人体数据狂魔|抗衰极客|硅谷企业家|传说中的“换血富豪”\nchina@bryanjohnson.com",
+    "follows": 1,
+    "fans": 163599,
+    "interaction": 397419,
+    "notes_count": 2,
+    "tags": [
+      {
+        "name": "48岁",
+        "tagType": "info"
+      },
+      {
+        "name": "美国加利福尼...",
+        "tagType": "location"
+      },
+      {
+        "name": "芝加哥大学",
+        "tagType": "college"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T12:59:12.402Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "67d46c17000000001d005c62",
+        "title": "Bryan日常防护微塑料污染的措施(图文版)",
+        "desc": "不是危言耸听，而是愈发严重的全球性问题，无处不在的微塑料正在侵入你体内。今天跟大家分享微塑料的相关知识，以及我日常防护的小技巧，希望能帮到你们！\n﻿#blueprint[话题]#﻿ ﻿#bryan_johnson[话题]#﻿ ﻿#Bryan[话题]#﻿ ﻿#我的日常[话题]#﻿ ﻿#抗衰[话题]#﻿ ﻿#蓝图计划[话题]#﻿ ﻿#硅谷富豪[话题]#﻿ ﻿#微塑料[话题]#﻿ ﻿#微塑料问题[话题]#﻿ ﻿#我的健康生活[话题]#﻿",
+        "create_time": 1741974551000,
+        "user_id": "66925cf500000000030317fa",
+        "nickname": "Bryan Johnson",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/66bc1bf2971e301ce387c425.jpg",
+        "ip_location": "",
+        "liked_count": "604",
+        "collected_count": "595",
+        "comment_count": "39",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/67d46c17000000001d005c62",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "67d46d3200000000150015a0",
+          "content": "为了方便大家高效提炼要点，我让团队帮忙整理了图文版笔记，想了解更多细节，请观看同名视频版笔记。",
+          "create_time": 1741974835000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "14",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "67d5a5d7000000000f033b67",
+          "content": "请问，洗衣液的什么成分是含有塑料的？",
+          "create_time": 1742054872000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "云南",
+          "like_count": "1",
+          "sub_comment_count": "7"
+        },
+        {
+          "comment_id": "67d4f5c1000000001802bcfc",
+          "content": "真的很有用！hepa过滤器吸尘器！[哭惹R]我的鼻炎好了太多。",
+          "create_time": 1742009793000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "2",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "67efb4c0000000001203202b",
+          "content": "真的无法避免，只能尽量减少，别太焦虑，谁也做不到完全无塑料，没办法这个世界已经这样了",
+          "create_time": 1743762624000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "4",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d52c68000000000f03aa40",
+          "content": "橡胶树脂这种材料算塑料吗？我的厨房用具都是这种材料不伤锅…",
+          "create_time": 1742023785000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "日本",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "67d4c26d000000001802a771",
+          "content": "这种图文方式很不错，也方便保存",
+          "create_time": 1741996654000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "2",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "687a1933000000001102ef12",
+          "content": "@宇棋棋_ markmark",
+          "create_time": 1752832307000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67f6fcf2000000002001611e",
+          "content": "过滤器的管道不也是塑料管吗[doge]",
+          "create_time": 1744239859000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖南",
+          "like_count": "1",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67f2a015000000001f00bbb1",
+          "content": "无所谓，比微塑料可怕多的东西我们都在吃",
+          "create_time": 1743953942000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "福建",
+          "like_count": "1",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67f111880000000012000ef0",
+          "content": "不含双酚A的塑料瓶可以用吗",
+          "create_time": 1743851912000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67ed522c0000000012020263",
+          "content": "@别给我画饼",
+          "create_time": 1743606317000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67e9cda8000000001200adca",
+          "content": "Thanks for bringing this issue to our attention. Microplastic indeed is a big crisis to the nature and human beings",
+          "create_time": 1743375785000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67e6ddaf000000001f00923f",
+          "content": "many thanks Bryan team",
+          "create_time": 1743183279000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67df62f5000000001f006ce1",
+          "content": "@女二粉",
+          "create_time": 1742693110000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67de59cc000000001f0189f1",
+          "content": "是个有钱的好人啊。以身入局",
+          "create_time": 1742625229000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d8acff00000000150297f4",
+          "content": "感谢johnson的提示",
+          "create_time": 1742253311000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d6e7d4000000001801c6e9",
+          "content": "Aha, something pop-up on my mind, retainer!",
+          "create_time": 1742137300000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "马来西亚",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d6e0bf00000000180055dd",
+          "content": "请问大家，净水器有推荐的吗",
+          "create_time": 1742135488000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d6803f000000001800d230",
+          "content": "Thank you!!![玫瑰R][玫瑰R][玫瑰R][抱拳R][抱拳R][抱拳R]",
+          "create_time": 1742110783000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "加拿大",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67d60b47000000001801f618",
+          "content": "thx💗",
+          "create_time": 1742080840000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "重庆",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    },
+    {
+      "post_info": {
+        "post_id": "68fb739e000000000700d230",
+        "title": "我是如何降低“蝌蚪”中的微塑料含量的",
+        "desc": "我“蝌蚪”中的微塑料含量降低了85%🥳\n2024年11月：165个颗粒/毫升\n2025年7月：20个颗粒/毫升\n同一时期，我血液中的微塑料含量也出现了几乎同等幅度的下降🥳\n2024年10月：70个颗粒/毫升\n2025年5月：10个颗粒/毫升\n微塑料可能引发“蛋蛋”炎症、影响“蝌蚪”活力😱\n下面分享我的实操方法：\n1️⃣每天93℃桑拿20分钟，低温保护🥜\n2️⃣切断微塑料主要来源，安装反渗透滤水器，扔掉塑料砧板，避免微波炉加热塑料容器中的食物\n\t\n#bryan_johnson[话题]# #Bryan[话题]# #blueprint[话题]# #蓝图计划[话题]# #我的健康生活[话题]##健康养生[话题]##微塑料[话题]##男性健康[话题]#",
+        "create_time": 1761309598000,
+        "user_id": "66925cf500000000030317fa",
+        "nickname": "Bryan Johnson",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/66bc1bf2971e301ce387c425.jpg",
+        "ip_location": "",
+        "liked_count": "138",
+        "collected_count": "71",
+        "comment_count": "29",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/68fb739e000000000700d230",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "68fc20d8000000003802f5be",
+          "content": "93℃桑拿？？？人都煮熟了",
+          "create_time": 1761353945000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "3",
+          "sub_comment_count": "9"
+        },
+        {
+          "comment_id": "68fb91b7000000003300693c",
+          "content": "所以应该喝什么水 还可以喝瓶装水吗 孩子上学带水 可以用塑料水壶吗 还有应该使用什么样的滤芯过滤水呢",
+          "create_time": 1761317304000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "澳大利亚",
+          "like_count": "1",
+          "sub_comment_count": "9"
+        },
+        {
+          "comment_id": "68fc4812000000003701351f",
+          "content": "冰敷？",
+          "create_time": 1761363986000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "69076750000000003300e125",
+          "content": "谢谢你用自己身体解答所有人都疑惑[点赞R]",
+          "create_time": 1762092880000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68fea96f000000003802fe8c",
+          "content": "微塑料已经无处不在了，坦然接受吧",
+          "create_time": 1761519983000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "1",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68fd8e32000000003900048b",
+          "content": "发之前先审核一下吧",
+          "create_time": 1761447474000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68fcae500000000033005a30",
+          "content": "[微笑R] 我已經提前幫你宣傳了一波",
+          "create_time": 1761390161000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "中国香港",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68fbaec2000000003300fdd9",
+          "content": "Hemoadsorption for micro plastic removal",
+          "create_time": 1761324739000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68fb80250000000038009ab4",
+          "content": "Great [斜眼R]",
+          "create_time": 1761312806000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69471ece000000000601a9c6",
+          "content": "切菜板没办法，都试过了，木头发霉，不锈钢太响太薄，最后还是塑料板了……[笑哭R][笑哭R][笑哭R]生活里充满塑料，超市的东西包装都是塑料……，尽量家里用不锈钢水盘，不锈钢沥水，不锈钢碗，不锈钢杯子，不锈钢锅……[笑哭R][笑哭R][笑哭R]少买点垃圾吧",
+          "create_time": 1766268622000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 2,
+    "total_comments": 30,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T12:59:12.403Z"
+  }
+}

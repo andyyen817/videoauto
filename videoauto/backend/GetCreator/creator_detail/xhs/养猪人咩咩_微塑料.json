@@ -1,0 +1,146 @@
+{
+  "creator_info": {
+    "user_id": "5b24d0ef11be107cad073ff9",
+    "nickname": "养猪人咩咩",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31c97tdqf0sbg4a6ac48eufvpqg7rti8?imageView2/2/w/360/format/webp",
+    "description": "🇨🇳人大本🇨🇭ETHZ 硕博 🇨🇦McGill博后🇺🇸哈佛博后 \nENFJ-A \n微纳塑料 PFAS 环境与健康影响评价",
+    "follows": 170,
+    "fans": 3283,
+    "interaction": 13825,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-male-v1.png",
+        "name": "31岁",
+        "tagType": "info"
+      },
+      {
+        "name": "美国马萨诸塞...",
+        "tagType": "location"
+      },
+      {
+        "name": "留学顾问",
+        "tagType": "profession"
+      },
+      {
+        "tagType": "profession",
+        "name": "心理博主"
+      },
+      {
+        "name": "苏黎世联邦理工...",
+        "tagType": "college"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T02:54:38.338Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "67a235f60000000018009a30",
+        "title": "关于子刊微塑料新热点文章的争议",
+        "desc": "早上起床刷到linked英上转发的关于微塑料在脑细胞里的生物积累发表了一篇新文章在nat med上，其实没太在意，微塑料纳米塑料在各种各样的生物样品中检测出来也不是什么新鲜事儿了。但再刷刷发现，诶～我们领域里的“挑刺”专家也发表了评论（图二），言辞犀利直指这文章就是一个joke，因为没考虑到在pyrolysisGCMS分析中油脂对PE可能会产生干扰（因为油脂和PE中都有经过裂解后CH2的碎片，因此m/z图中可能会造成false positive）\n\t\n讲到这里，我就很感兴趣了，因为这个确实是我一直关注的领域，就是纳米塑料的源头或者是表征方法。而且这个false positive我也是有考虑过的，比如之前我们文章有探讨过低聚物和高聚物分子也是裂解会产生同样的m/z，但由于分子量不同，retention time是不同的。那如果是只用m/z来定性和定量而不讨论retention time的话肯定会影响到结论。这再一次证明了我们最近投稿出去的观点文章，就是纳米塑料的分子量信息在表征中非常重要而不仅仅是现在大家都在关注polymer type和size。\n\t\n有意思的事情来了，于是我尝试着问了一下Deepseek，“有没有证据显示油脂对分析生物样品的polyethylene微塑料有干扰作用”果然找到了一篇非常相关的文章还出自认识的人，后来定睛一看nat med这篇文章的共一我去年开会的时候也见过还聊过。本着少一事不如多认识一个人的原则，联系了通讯作者并且得到了快速回复说他们确实也提到了这个问题，没想到他这个月还要来麦吉尔，且约我线下聊聊。\n\t\n我觉得这个讨论确实有点意思就在某英上把我整理的信息pros and cons都评论在了这个争论下面，有兴趣的可以去围观一下。很好，真是充实而又什么都没做的一上午\n\t\n#学术论文[话题]# #学术[话题]# #sci[话题]# #nature子刊[话题]#",
+        "create_time": 1738683894000,
+        "user_id": "5b24d0ef11be107cad073ff9",
+        "nickname": "养猪人咩咩",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31c97tdqf0sbg4a6ac48eufvpqg7rti8",
+        "ip_location": "",
+        "liked_count": "111",
+        "collected_count": "80",
+        "comment_count": "14",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/67a235f60000000018009a30",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "67a2e4aa000000001403c231",
+          "content": "dusan教授[笑哭R] 微塑料领域的质量把控专家。已经在推特上看到好几篇顶刊文章被他捶死了[偷笑R]",
+          "create_time": 1738728619000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "7",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "686641fd000000002000c1c0",
+          "content": "所以对于微塑料的定性定量分析，pygcms和光谱法哪个比较主流比较科学严谨？最近要购置仪器做调研，看了一圈各有利弊，就一份钱不知道买哪种的了",
+          "create_time": 1751532030000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "河北",
+          "like_count": "0",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "6845c0b5000000001c02d8f0",
+          "content": "老师，我想请问一下按照现在的研究，如果桶装水烧开了喝，微塑料的影响大吗？实在是家里的管道比较老化了，自来水经常带铁锈，考虑换桶装水又患上了微塑料焦虑[哭惹R]",
+          "create_time": 1749401781000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "67a26bef000000000a019fca",
+          "content": "有些脂肪酸也和PFAS有质谱上的干扰 retention time还相似[笑哭R] 但高分辨质谱可以看出来差别",
+          "create_time": 1738697711000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "2",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6974b83f000000000f01e99e",
+          "content": "我要是早点刷到这个就好了，也不用调研很久关于微塑料是否引发脑血栓这个课题。微塑料怎么通过血脑屏障入脑以及具体的代谢过程都没有个确切的说法。",
+          "create_time": 1769257023000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67a2515c00000000210345ae",
+          "content": "学到了[赞R]原来表征也主要用mass spec",
+          "create_time": 1738690909000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "67a2416f000000001a00c2b6",
+          "content": "[赞R][赞R][赞R]",
+          "create_time": 1738686832000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "",
+          "like_count": "1",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 7,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:54:38.338Z"
+  }
+}

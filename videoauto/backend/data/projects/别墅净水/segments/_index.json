@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-02-12T05:09:58.293Z",
+  "items": [
+    {
+      "id": "seg_1770872995745_001",
+      "sourceVideo": "video_1770872991629.mp4",
+      "path": "data\\projects\\别墅净水\\segments\\seg_1770872995745_001.mp4",
+      "thumbnail": "/api/library/thumbnail?path=data%5Cprojects%5C%E5%88%AB%E5%A2%85%E5%87%80%E6%B0%B4%5Cthumbnails%5Cseg_1770872995745_001.jpg",
+      "startTime": 0,
+      "endTime": 3.599675,
+      "duration": 3.6,
+      "label": "视频片段",
+      "description": "视频片段 1 (0s-3s)",
+      "confidence": 0.3,
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": "1.78",
+      "videoType": "横屏",
+      "analyzedBy": "ffmpeg",
+      "createdAt": "2026-02-12T05:09:58.290Z"
+    }
+  ]
+}

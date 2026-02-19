@@ -1,0 +1,184 @@
+{
+  "creator_info": {
+    "user_id": "5ba30f5d47162600018d4603",
+    "nickname": "amuo",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo319qbe0s0mo004b2r5a7lqhg32f2fcvg?imageView2/2/w/360/format/webp",
+    "description": "💭amuo的生活日记",
+    "follows": 216,
+    "fans": 1187,
+    "interaction": 11244,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "小红书素材",
+    "collected_at": "2026-02-01T02:20:15.058Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "681f40f40000000023001073",
+        "title": "📸tail of spring（附模版）",
+        "desc": "抓住春天的尾巴\n🌸🤏\n#送你一张春天的壁纸[话题]# #手帐拼贴[话题]# #plog[话题]# #记录我的生活[话题]# #浪漫生活的记录者[话题]# #审美积累[话题]# #来自星星的艺术家[话题]# #电子手帐[话题]# #涂鸦[话题]# #procreate[话题]# #画画的日常[话题]#",
+        "create_time": 1746878708000,
+        "user_id": "5ba30f5d47162600018d4603",
+        "nickname": "amuo",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo319qbe0s0mo004b2r5a7lqhg32f2fcvg",
+        "ip_location": "",
+        "liked_count": "969",
+        "collected_count": "462",
+        "comment_count": "26",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/681f40f40000000023001073",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "68418035000000001c01e2fd",
+          "content": "我的天啊 都是你自己画的吗[皱眉R]",
+          "create_time": 1749123125000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "2",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "683314ac000000001c02fe9b",
+          "content": "有模版的话怎么将图片插入呀[皱眉R][皱眉R]",
+          "create_time": 1748178092000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "691f17df00000000160248bc",
+          "content": "可爱",
+          "create_time": 1763645408000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68c67f18000000003002021b",
+          "content": "可以拿图吗？[飞吻R]",
+          "create_time": 1757839128000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖南",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68a1831a000000002603e956",
+          "content": "姐妹接商业插画嘛[皱眉R]",
+          "create_time": 1755415322000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "福建",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68478c93000000001e035304",
+          "content": "老师 想问一下 用的是什么画笔",
+          "create_time": 1749519507000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68457f7c000000000b01474c",
+          "content": "好可爱啊啊！蹲蹲老师是怎么画嘟！\n是先创建一张大尺寸的画布然后导出之后裁剪嘛～～",
+          "create_time": 1749385084000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68426e020000000003034685",
+          "content": "好厉害好厉害",
+          "create_time": 1749184003000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "681f7235000000000900f794",
+          "content": "哇真的好可爱！！",
+          "create_time": 1746891318000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "681f525b0000000004009573",
+          "content": "喜欢💕",
+          "create_time": 1746883163000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68fcb8c50000000037011ea0",
+          "content": "吱吱吱。",
+          "create_time": 1761392838000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "重庆",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68458913000000000b014ed8",
+          "content": "大善人[红色心形R][红色心形R][红色心形R]",
+          "create_time": 1749387539000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 12,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:20:15.058Z"
+  }
+}

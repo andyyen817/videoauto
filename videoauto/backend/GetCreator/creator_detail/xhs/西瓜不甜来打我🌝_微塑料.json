@@ -1,0 +1,280 @@
+{
+  "creator_info": {
+    "user_id": "5b4be8f46b58b72d8a9b1f75",
+    "nickname": "西瓜不甜来打我🌝",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/63b5655a877f58de10722507.jpg?imageView2/2/w/360/format/webp",
+    "description": "爆肝扒文献，养生文献📚🍉\n写满1w篇文献，流行病学📍上海\n大号无法回复，@佛系佛系萝卜头。 无他号‼️",
+    "follows": 82,
+    "fans": 58293,
+    "interaction": 963282,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      },
+      {
+        "name": "中国",
+        "tagType": "location"
+      },
+      {
+        "name": "上海交通大学",
+        "tagType": "college"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T03:07:08.813Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "682990a4000000002001da0b",
+        "title": "顶级毒理学家：如何排出身体内微塑料方法‼️",
+        "desc": "这下半部分如何应对，上周分享了上半部分影响‼️\n顶级毒理学博士Dr.Yvonne:拥有23年经验，专注生殖毒性，内分泌干扰、不孕症和癌症等领域。\n研究发现这些生活中常用产品（如不粘锅、塑料容器、香水和化妆等）都含有潜在有害的化学物，造成不孕不育，孩子健康发育等。\n\t\n罗列了日常毒素主要来源。\n微塑料的危害,给出了建议的解决方案关于身体如何排毒与防护,替代方案。食物选择和运动建议。\n可以结合自身实际参考。#健康科普[话题]# #微塑料[话题]# #长新冠[话题]# #内分泌失调[话题]# #抗炎[话题]# #远离病毒[话题]# #自身免疫系统疾病[话题]# #慢性疾病[话题]# #肾炎[话题]# #甲状腺结节[话题]# #肺结节[话题]# #过敏[话题]##不孕不育[话题]##谷胱甘肽[话题]# #新冠[话题]##维生素D[话题]#",
+        "create_time": 1747554468000,
+        "user_id": "5b4be8f46b58b72d8a9b1f75",
+        "nickname": "西瓜不甜来打我🌝",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/63b5655a877f58de10722507.jpg",
+        "ip_location": "",
+        "liked_count": "37206",
+        "collected_count": "38596",
+        "comment_count": "1311",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/682990a4000000002001da0b",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "video"
+      },
+      "comments": [
+        {
+          "comment_id": "682af52f000000000a03464b",
+          "content": "关于微塑料的国内外文献很多，我觉得微塑料虽然不能完全隔绝。从日常的小事，降低也是好的。里面细节很多，值得看完，不用过于焦虑。",
+          "create_time": 1747645744000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "417",
+          "sub_comment_count": "22"
+        },
+        {
+          "comment_id": "682aacb5000000001c03472a",
+          "content": "省流版：微塑料非常有害，尽量减少食物与塑料的接触，不锈钢玻璃都很好。饮用自来水前需要过滤和煮沸。不用带香味的，自己做饭，有机食品，减少购买加工食物，少用止汗露。用更安全的无香护肤品和化妆品。建议用有机无香的卫生棉条等女性用品。避免聚酯，人工合成纤维的衣服，含微塑料。如果喜欢洗衣香香的改用滴有精油的羊毛球在烘干机。相关法律法规改变很慢，建议从自身做起。",
+          "create_time": 1747627190000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "天津",
+          "like_count": "3531",
+          "sub_comment_count": "186"
+        },
+        {
+          "comment_id": "682abd23000000001c02ebc1",
+          "content": "我说一句，不要用塑料菜板，竹子复合板也不要用，最好用实木的！塑料水杯要避免，牙刷用纳米硅胶的。",
+          "create_time": 1747631396000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "美国",
+          "like_count": "631",
+          "sub_comment_count": "167"
+        },
+        {
+          "comment_id": "682b4740000000001c02c54c",
+          "content": "看完之后我觉得，人固有一死....[笑哭R]",
+          "create_time": 1747666752000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "833",
+          "sub_comment_count": "35"
+        },
+        {
+          "comment_id": "682b4b65000000000802458b",
+          "content": "很想问下宝宝的那些奶瓶，ppsu，硅胶啥的，也都是微塑料吗",
+          "create_time": 1747667814000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "安徽",
+          "like_count": "15",
+          "sub_comment_count": "46"
+        },
+        {
+          "comment_id": "685353bf000000000400f415",
+          "content": "补充:黑色的塑料千万不要用",
+          "create_time": 1750291392000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "6",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "684409cb000000000b02fcba",
+          "content": "那些胶囊药是不是也不能吃[笑哭R]",
+          "create_time": 1749289420000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "2",
+          "sub_comment_count": "6"
+        },
+        {
+          "comment_id": "684e2cdd0000000020010ad6",
+          "content": "实际上最近在100度加热盘加热可以微波炉加热的盒子底有融化迹象，很多不能直接接触100度，可能80左右",
+          "create_time": 1749953758000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "4",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68d287650000000030004616",
+          "content": "不是，姨妈用品那儿说了半天，这不能用那不能用，那要用什么呀，总不可能用手接吧[萌萌哒R]",
+          "create_time": 1758627685000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "684cc3d8000000000401e8cc",
+          "content": "那手机壳呢[笑哭R]",
+          "create_time": 1749861337000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "2",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "6947997f000000003800f26a",
+          "content": "饮用水和牛奶的包装都是塑料的。怎么破[doge]",
+          "create_time": 1766300031000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "691131530000000039027472",
+          "content": "瞎说什么大实话",
+          "create_time": 1762734420000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68f44ee8000000003803f6ec",
+          "content": "但不锈钢也怕不是真的，重金属之类问题[笑哭R]",
+          "create_time": 1760841448000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "68d7ede70000000019039824",
+          "content": "婴儿的很多都是塑料啊？这[笑哭R]真的活的太累了吧",
+          "create_time": 1758981608000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68c56cc9000000003001f422",
+          "content": "这个在哪里看啊[害羞R]",
+          "create_time": 1757768906000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "安徽",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68b5a63b000000003000849e",
+          "content": "这是哪个大学的博士呀",
+          "create_time": 1756735036000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "安徽",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68a18468000000002700dc0e",
+          "content": "如果真的是这样 那护肤品才不会像现在这样无功无过[笑哭R]",
+          "create_time": 1755415656000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "68971642000000002b0162fa",
+          "content": "@快乐的兔子",
+          "create_time": 1754732099000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6884adf0000000001100ee21",
+          "content": "@杨咩咩🙄",
+          "create_time": 1753525744000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "687266fc000000000c026304",
+          "content": "卧槽！",
+          "create_time": 1752327932000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "澳大利亚",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 20,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T03:07:08.815Z"
+  }
+}

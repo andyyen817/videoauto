@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaddleSpeech TTS + Voice Cloning</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Microsoft YaHei', Arial, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); overflow: hidden; }
+        .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 25px; text-align: center; }
+        .header h1 { font-size: 26px; margin-bottom: 6px; }
+        .header p { opacity: 0.9; font-size: 13px; }
+        .content { padding: 25px; }
+        .tabs { display: flex; border-bottom: 2px solid #e0e0e0; margin-bottom: 20px; }
+        .tab { flex: 1; padding: 12px; text-align: center; cursor: pointer; font-size: 15px; font-weight: bold; color: #999; border-bottom: 3px solid transparent; transition: all 0.3s; }
+        .tab:hover { color: #667eea; }
+        .tab.active { color: #667eea; border-bottom-color: #667eea; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .section { margin-bottom: 18px; }
+        .section-title { font-size: 15px; font-weight: bold; color: #333; margin-bottom: 10px; display: flex; align-items: center; }
+        .section-title::before { content: ''; width: 4px; height: 18px; background: #667eea; margin-right: 8px; border-radius: 2px; }
+        textarea { width: 100%; padding: 12px; border: 2px solid #e0e0e0; border-radius: 10px; font-size: 15px; font-family: inherit; resize: vertical; min-height: 90px; transition: border-color 0.3s; }
+        textarea:focus { outline: none; border-color: #667eea; }
+        .char-count { text-align: right; color: #999; font-size: 12px; margin-top: 3px; }
+        .speaker-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+        .speaker-btn { padding: 10px; border: 2px solid #e0e0e0; border-radius: 8px; background: white; cursor: pointer; transition: all 0.3s; font-size: 13px; }
+        .speaker-btn:hover { border-color: #667eea; background: #f5f7ff; }
+        .speaker-btn.active { border-color: #667eea; background: #667eea; color: white; }
+        .upload-area { border: 2px dashed #ccc; border-radius: 10px; padding: 25px; text-align: center; cursor: pointer; transition: all 0.3s; background: #fafafa; }
+        .upload-area:hover { border-color: #667eea; background: #f5f7ff; }
+        .upload-area.has-file { border-color: #4caf50; background: #f0fff0; }
+        .upload-area input[type="file"] { display: none; }
+        .upload-filename { color: #4caf50; font-weight: bold; margin-top: 8px; font-size: 14px; }
+        .btn { width: 100%; padding: 14px; color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: bold; cursor: pointer; transition: transform 0.2s; margin-top: 10px; }
+        .btn-primary { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .btn-clone { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .btn:hover { transform: translateY(-2px); }
+        .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+        .result-section { display: none; margin-top: 15px; padding: 15px; background: #f5f7ff; border-radius: 10px; }
+        .result-section.show { display: block; }
+        audio { width: 100%; margin: 10px 0; }
+        .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+        .info-item { text-align: center; padding: 10px; background: white; border-radius: 8px; }
+        .info-label { font-size: 11px; color: #999; margin-bottom: 3px; }
+        .info-value { font-size: 17px; font-weight: bold; color: #667eea; }
+        .loading { display: none; text-align: center; padding: 15px; }
+        .loading.show { display: block; }
+        .spinner { border: 4px solid #f3f3f3; border-top: 4px solid #667eea; border-radius: 50%; width: 34px; height: 34px; animation: spin 1s linear infinite; margin: 0 auto 8px; }
+        @keyframes spin { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
+        .error { display: none; padding: 12px; background: #fee; border: 1px solid #fcc; border-radius: 8px; color: #c33; margin-top: 10px; }
+        .error.show { display: block; }
+        .note { background: #fff9e6; border-left: 4px solid #ffc107; padding: 10px; margin-top: 12px; border-radius: 5px; font-size: 12px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>PaddleSpeech TTS + Voice Cloning</h1>
+            <p>语音合成 | 零样本语音克隆 | CPU模式</p>
+        </div>
+        <div class="content">
+            <div class="tabs">
+                <div class="tab active" onclick="switchTab('tts')">语音合成</div>
+                <div class="tab" onclick="switchTab('clone')">语音克隆</div>
+            </div>
+            <!-- TTS Tab -->
+            <div id="tab-tts" class="tab-content active">
+                <div class="section">
+                    <div class="section-title">输入文本</div>
+                    <textarea id="ttsText" placeholder="请输入要合成的文本（最多1000字）..."></textarea>
+                    <div class="char-count"><span id="ttsCount">0</span> / 1000</div>
+                </div>
+                <div class="section">
+                    <div class="section-title">选择音色</div>
+                    <div class="speaker-grid" id="speakerGrid">
+                        {% for spk_id, spk_name in speakers.items() %}
+                        <button class="speaker-btn" data-spk-id="{{ spk_id }}">{{ spk_name }}</button>
+                        {% endfor %}
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="section-title">选择情绪风格</div>
+                    <div class="speaker-grid">
+                        <button class="speaker-btn emotion-btn active" data-emotion="neutral" onclick="selectEmotion('neutral')">中性</button>
+                        <button class="speaker-btn emotion-btn" data-emotion="happy" onclick="selectEmotion('happy')">高兴</button>
+                        <button class="speaker-btn emotion-btn" data-emotion="sad" onclick="selectEmotion('sad')">悲伤</button>
+                        <button class="speaker-btn emotion-btn" data-emotion="angry" onclick="selectEmotion('angry')">愤怒</button>
+                    </div>
+                </div>
+                <button class="btn btn-primary" id="ttsBtn" onclick="generateTTS()">生成语音</button>
+                <div class="loading" id="ttsLoading"><div class="spinner"></div><p>正在生成语音...</p></div>
+                <div class="error" id="ttsError"></div>
+                <div class="result-section" id="ttsResult">
+                    <div class="section-title">生成结果</div>
+                    <audio id="ttsAudio" controls></audio>
+                    <div class="info-grid">
+                        <div class="info-item"><div class="info-label">音频时长</div><div class="info-value" id="ttsDuration">-</div></div>
+                        <div class="info-item"><div class="info-label">生成时间</div><div class="info-value" id="ttsGenTime">-</div></div>
+                        <div class="info-item"><div class="info-label">文本长度</div><div class="info-value" id="ttsTextLen">-</div></div>
+                    </div>
+                </div>
+                <div class="note">174种预设音色 | 最长1000字 | CPU模式约5-10秒/句</div>
+            </div>
+
+            <!-- Clone Tab -->
+            <div id="tab-clone" class="tab-content">
+                <div class="section">
+                    <div class="section-title">上传参考音频（3-10秒清晰语音）</div>
+                    <div class="upload-area" id="uploadArea" onclick="document.getElementById('audioFile').click()">
+                        <div style="font-size:36px">&#127908;</div>
+                        <div class="upload-text">点击上传 WAV/MP3 音频文件</div>
+                        <div class="upload-filename" id="fileName"></div>
+                        <input type="file" id="audioFile" accept="audio/*" onchange="handleFileSelect(this)">
+                    </div>
+                </div>
+                <div class="section">
+                    <div class="section-title">输入要合成的文本</div>
+                    <textarea id="cloneText" placeholder="输入文本，将用参考音频的声音朗读（最多500字）..."></textarea>
+                    <div class="char-count"><span id="cloneCount">0</span> / 500</div>
+                </div>
+                <button class="btn btn-clone" id="cloneBtn" onclick="generateClone()">克隆语音</button>
+                <div class="loading" id="cloneLoading"><div class="spinner"></div><p>正在克隆语音，请稍候...</p></div>
+                <div class="error" id="cloneError"></div>
+                <div class="result-section" id="cloneResult">
+                    <div class="section-title">克隆结果</div>
+                    <audio id="cloneAudio" controls></audio>
+                    <div class="info-grid">
+                        <div class="info-item"><div class="info-label">音频时长</div><div class="info-value" id="cloneDuration">-</div></div>
+                        <div class="info-item"><div class="info-label">生成时间</div><div class="info-value" id="cloneGenTime">-</div></div>
+                        <div class="info-item"><div class="info-label">文本长度</div><div class="info-value" id="cloneTextLen">-</div></div>
+                    </div>
+                </div>
+                <div class="note">
+                    <strong>参考音频要求：</strong>
+                    <ul style="margin: 5px 0 0 20px; font-size: 12px;">
+                        <li>时长：1.6-120秒（推荐3-10秒）</li>
+                        <li>格式：WAV/MP3/OGG等常见格式</li>
+                        <li>大小：最大50MB</li>
+                        <li>内容：清晰的单人语音，无背景噪音</li>
+                    </ul>
+                </div>
+            </div>
+    <script>
+        let selectedSpeaker = 0;
+        let selectedEmotion = 'neutral';
+        const speakerBtns = document.querySelectorAll('.speaker-btn:not(.emotion-btn)');
+        speakerBtns[0] && speakerBtns[0].classList.add('active');
+
+        function selectEmotion(emotion) {
+            selectedEmotion = emotion;
+            document.querySelectorAll('.emotion-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelector(`[data-emotion="${emotion}"]`).classList.add('active');
+        }
+
+        function switchTab(tab) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+            document.querySelector(`.tab:nth-child(${tab==='tts'?1:2})`).classList.add('active');
+            document.getElementById('tab-'+tab).classList.add('active');
+        }
+
+        document.getElementById('ttsText').addEventListener('input', function() {
+            if(this.value.length > 1000) this.value = this.value.substring(0,1000);
+            document.getElementById('ttsCount').textContent = this.value.length;
+        });
+        document.getElementById('cloneText').addEventListener('input', function() {
+            if(this.value.length > 500) this.value = this.value.substring(0,500);
+            document.getElementById('cloneCount').textContent = this.value.length;
+        });
+
+        speakerBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (!this.classList.contains('emotion-btn')) {
+                    speakerBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    selectedSpeaker = parseInt(this.dataset.spkId);
+                }
+            });
+        });
+
+        function handleFileSelect(input) {
+            if(input.files.length > 0) {
+                document.getElementById('fileName').textContent = input.files[0].name;
+                document.getElementById('uploadArea').classList.add('has-file');
+            }
+        }
+
+        async function generateTTS() {
+            const text = document.getElementById('ttsText').value.trim();
+            if(!text) { showError('ttsError','请输入文本'); return; }
+            hideError('ttsError'); hide('ttsResult');
+            show('ttsLoading'); disable('ttsBtn');
+            try {
+                const res = await fetch('/api/tts', {
+                    method:'POST', headers:{'Content-Type':'application/json'},
+                    body: JSON.stringify({text, spk_id: selectedSpeaker, emotion: selectedEmotion})
+                });
+                const data = await res.json();
+                if(data.success) {
+                    document.getElementById('ttsAudio').src = data.url;
+                    document.getElementById('ttsDuration').textContent = data.duration+'s';
+                    document.getElementById('ttsGenTime').textContent = data.generation_time+'s';
+                    document.getElementById('ttsTextLen').textContent = data.text_length;
+                    show('ttsResult'); document.getElementById('ttsAudio').play();
+                } else { showError('ttsError', data.error); }
+            } catch(e) { showError('ttsError', e.message); }
+            finally { hide('ttsLoading'); enable('ttsBtn'); }
+        }
+
+        async function generateClone() {
+            const fileInput = document.getElementById('audioFile');
+            const text = document.getElementById('cloneText').value.trim();
+            if(!fileInput.files.length) { showError('cloneError','请上传参考音频'); return; }
+            if(!text) { showError('cloneError','请输入文本'); return; }
+            hideError('cloneError'); hide('cloneResult');
+            show('cloneLoading'); disable('cloneBtn');
+            try {
+                const formData = new FormData();
+                formData.append('audio', fileInput.files[0]);
+                formData.append('text', text);
+                const res = await fetch('/api/clone', {method:'POST', body: formData});
+                const data = await res.json();
+                if(data.success) {
+                    document.getElementById('cloneAudio').src = data.url;
+                    document.getElementById('cloneDuration').textContent = data.duration+'s';
+                    document.getElementById('cloneGenTime').textContent = data.generation_time+'s';
+                    document.getElementById('cloneTextLen').textContent = data.text_length;
+                    show('cloneResult'); document.getElementById('cloneAudio').play();
+                } else { showError('cloneError', data.error); }
+            } catch(e) { showError('cloneError', e.message); }
+            finally { hide('cloneLoading'); enable('cloneBtn'); }
+        }
+
+        function show(id){document.getElementById(id).classList.add('show')}
+        function hide(id){document.getElementById(id).classList.remove('show')}
+        function showError(id,msg){document.getElementById(id).textContent=msg;show(id)}
+        function hideError(id){hide(id)}
+        function disable(id){document.getElementById(id).disabled=true}
+        function enable(id){document.getElementById(id).disabled=false}
+    </script>
+</div></div>
+</body></html>

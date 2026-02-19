@@ -1,0 +1,280 @@
+{
+  "creator_info": {
+    "user_id": "6003ec8000000000010011b2",
+    "nickname": "职场懒人",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ri1ekieg0005o03ti0084dicb4qu9o?imageView2/2/w/360/format/webp",
+    "description": "不止工具，更关心 AI 如何提效\nObsidian · Agent Skills · AI自动化 \n长期主义更新",
+    "follows": 51,
+    "fans": 392,
+    "interaction": 5186,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      },
+      {
+        "name": "广东深圳",
+        "tagType": "location"
+      },
+      {
+        "name": "互联网从业者",
+        "tagType": "profession"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "小红书素材",
+    "collected_at": "2026-02-01T02:19:24.606Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "696df1f2000000001a029290",
+        "title": "写了个Skill，帮我自动生成笔记配图",
+        "desc": "后台有同学问：你的配图是怎么做的？是用 Figma 还是 Canva？\n\t\n说实话，这些图我一张都没用设计软件改过。我给自己写了一个 \"做图 Skill\"（可以理解为 AI 的专业技能包），现在我账号的所有配图，全都是 AI 一键生成的。[笑哭R]\n\t\n因为写完笔记还要找素材、调滤镜、对齐排版，真的太消耗心智了。作为一个懒人，[抓狂R]我选择用代码解决问题。\n\t\n🎯 什么是 xhs-images Skill？\n它不是一段简单的 Prompt，而是一个封装好的 “专家级能力包”。\n\t\n1️⃣ 它懂画风：内置了多种视觉风格。写美妆它自动匹配 Cute 风，写硬核科技它自动切 Tech 风。\n\t\n2️⃣ 它懂布局：它知道第一张要是封面（大字极简），中间要是干货卡片（高信息密度），最后要是流程演示。\n\t\n3️⃣ 全自动生产：我只需要把文章丢给它，几秒钟，三幅图自动出列。\n\t\n大家看图 1和2 ，这就是它的执行逻辑和成稿效果。\n\t\n🛠️ 核心原理 (硬核拆解)\n\t\n它的“大脑”其实是 SKILL.md 负责调度，配合我预设的 画风库。未来的 AI 不应该只是陪聊，而是要拥有具体的、专家级的 Skill。\n\t\n以后做图再也不求人，也不用加班熬夜修图了。\n\t\n🙋 谁能用？\n如果你在用 Cursor / Claude Code / Windsurf 这类 AI 编程工具，直接导入就能跑。\n\t\n#AI工具[话题]# #自动化[话题]# #效率技巧[话题]# #Skill[话题]# #设计干货[话题]# #新媒体运营工具[话题]##skills[话题]#",
+        "create_time": 1768813042000,
+        "user_id": "6003ec8000000000010011b2",
+        "nickname": "职场懒人",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ri1ekieg0005o03ti0084dicb4qu9o",
+        "ip_location": "",
+        "liked_count": "299",
+        "collected_count": "432",
+        "comment_count": "87",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/696df1f2000000001a029290",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "69706508000000000b03403e",
+          "content": "[害羞R]三连",
+          "create_time": 1768973577000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "上海",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "697960fe0000000031003a63",
+          "content": "求分享skills",
+          "create_time": 1769562367000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "697734f200000000090233e1",
+          "content": "已关注，求大佬分享[皱眉R]",
+          "create_time": 1769420018000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "697cc913000000003200093c",
+          "content": "已赞，求分享",
+          "create_time": 1769785620000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6979fe590000000009034653",
+          "content": "trae能用嘛",
+          "create_time": 1769602649000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "697b84f1000000000800e48d",
+          "content": "求分析SKILLS",
+          "create_time": 1769702642000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697a18a20000000005039ceb",
+          "content": "求分享，谢谢！",
+          "create_time": 1769609378000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697884370000000030024c1a",
+          "content": "能分享一下这个 skills 吗",
+          "create_time": 1769505847000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697dd22000000000140300af",
+          "content": "怎么用",
+          "create_time": 1769853473000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6976b7a4000000000601fd73",
+          "content": "求分享[偷笑R]",
+          "create_time": 1769387941000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697c5063000000000601c2e3",
+          "content": "三连求分享",
+          "create_time": 1769754724000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697c873400000000050311f9",
+          "content": "求分享！",
+          "create_time": 1769768757000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697a2af8000000000f00f99f",
+          "content": "求分享[赞R]",
+          "create_time": 1769614073000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697d7428000000000f019729",
+          "content": "求分享skill",
+          "create_time": 1769829416000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "697a320e000000000c00a004",
+          "content": "可以分享嘛",
+          "create_time": 1769615886000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6971a1cf0000000030025ff6",
+          "content": "关注了，博主能分享一下这个skills 吗",
+          "create_time": 1769054671000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "696fa28e000000001803b68b",
+          "content": "已关注三连  求博主分享[抱拳R][抱拳R]",
+          "create_time": 1768923790000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "1",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "696f1cf800000000320031e1",
+          "content": "求分享",
+          "create_time": 1768889592000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "697013d5000000000601c6f5",
+          "content": "已三连，求发",
+          "create_time": 1768952790000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69733e370000000018022f6a",
+          "content": "已关注三连，求博主分享[害羞R]",
+          "create_time": 1769160248000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "浙江",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 20,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:19:24.606Z"
+  }
+}

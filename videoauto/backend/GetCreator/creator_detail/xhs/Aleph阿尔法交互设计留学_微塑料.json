@@ -1,0 +1,58 @@
+{
+  "creator_info": {
+    "user_id": "59d4baa620e88f36b8a32ad6",
+    "nickname": "Aleph阿尔法交互设计留学",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/68568cab73284700010f2f3e.jpg?imageView2/2/w/360/format/webp",
+    "description": "▫️艺术留学指导\n▪️交互｜数媒｜产品｜服务｜视传\n▫️分享有趣的交互装置\n▪️打造个性化交互留学作品集\n▫️@ZIOGUAN",
+    "follows": 1,
+    "fans": 5202,
+    "interaction": 29304,
+    "notes_count": 1,
+    "tags": [],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T03:08:48.006Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "68a408a0000000001b0236d0",
+        "title": "交互案例｜皇艺IDE毕业设计",
+        "desc": "Author: Isaac\n\t\n在一次旧小区的走访中，设计师发现了一个被忽视的污染源——粉刷工人在铲漆和打磨时，空气中弥漫着肉眼看不见的有害粉尘和微塑料。由于传统的吸尘器和防护布笨重、限制行动，工人们往往直接放弃防护措施。事实上，建筑涂料维护每年会产生高达16.4万吨的微塑料，而一个工人每天就能释放约48勺的有害粉尘。正是这种震撼，让 Nulla 诞生了。\n\t\n◾️它是什么？\nNulla是一款可穿戴的电静电防护袖，专为粉刷和刮漆场景设计。它能在工人手部运动的气流尾流中“被动捕捉”微塑料粉尘，利用低电压静电板将有害颗粒吸附收集，做到无感佩戴、不影响操作速度。\n\t\n◾️它怎么工作？\n工人正常打磨时，袖套背部的电极板会吸附空气中的有害粉尘。当粉尘积累到一定量，只需将手伸入腰间的收纳袋，袖套会自动震动，将粉尘甩入滤芯中——全程免接触、免停工。日常动作就能完成空气净化。\n\t\n◾️ 设计亮点\n不同于笨重的吸尘器，Nulla轻便无绳，不影响灵活度。\n保留手部抓握感，不像手套那样束缚动作。\n创新气流利用：手部运动天然形成的低压区，反而变成捕捉污染的优势。\n独创“免接触清理”，避免二次污染。\n\t\n﻿#艺术留学作品集[话题]#﻿ ﻿#留学作品集辅导[话题]#﻿ ﻿#交互设计[话题]#﻿ ﻿#可穿戴装置[话题]#﻿ ﻿#rca[话题]#﻿ ﻿#ide[话题]#﻿ ﻿#产品设计[话题]#﻿ ﻿#创新设计[话题]#﻿ ﻿#设计灵感[话题]#﻿",
+        "create_time": 1755580576000,
+        "user_id": "59d4baa620e88f36b8a32ad6",
+        "nickname": "Aleph阿尔法交互设计留学",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/68568cab73284700010f2f3e.jpg",
+        "ip_location": "",
+        "liked_count": "64",
+        "collected_count": "42",
+        "comment_count": "1",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/68a408a0000000001b0236d0",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "68aad53f00000000300302ba",
+          "content": "是我的作品哈哈 感兴趣的可关注我～ 之后会更新更有意思的作品和创新！[赞R]。 感谢分享！",
+          "create_time": 1756026175000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "英国",
+          "like_count": "2",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 1,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T03:08:48.006Z"
+  }
+}

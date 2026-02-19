@@ -1,0 +1,53 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Build output
+dist/
+build/
+
+# Playwright browsers
+playwright-browsers/
+
+# PaddleSpeech models (large binary files)
+paddlespeech/models/
+
+# Portable runtimes (large binaries)
+videoauto/backend/portable/
+videoauto/backend/asr/ffmpeg.exe
+videoauto/backend/asr/ffprobe.exe
+
+# Large binary files
+*.dll
+*.exe
+*.zip
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env secrets
+.env
+*.env
+
+# Large media / output files
+*.mp4
+*.avi
+*.mov
+*.mkv
+uploads/
+output/
+temp/
+tmp/

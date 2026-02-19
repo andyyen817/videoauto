@@ -1,0 +1,82 @@
+{
+  "creator_info": {
+    "user_id": "55dc882967bc6510a89d1de5",
+    "nickname": "微观寿司",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ms23el95810414k1n42i7f5vpoal00?imageView2/2/w/360/format/webp",
+    "description": "UX designer 🧚‍♀️🪄用AI做好玩的设计\n👀爱美食和咖啡☕️\n也在@脆脆设计笔记 聊聊设计思维\n合作请✉️",
+    "follows": 307,
+    "fans": 11845,
+    "interaction": 269517,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      },
+      {
+        "tagType": "profession",
+        "name": "设计师"
+      },
+      {
+        "name": "科隆应用技术大...",
+        "tagType": "college"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "小红书素材",
+    "collected_at": "2026-02-01T02:19:30.528Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "697d7baa000000001a01da22",
+        "title": "AI直出整套UI素材！我设计了个爪爪日记APP!",
+        "desc": "#小红书艺术发光计划[话题]# #设计灵感[话题]# #交互设计[话题]# #宝藏APP[话题]# #设计干货[话题]# #UI设计师[话题]# #效率神器[话题]# #AI工具[话题]# #APP设计[话题]# #手机端界面[话题]#",
+        "create_time": 1769831338000,
+        "user_id": "55dc882967bc6510a89d1de5",
+        "nickname": "微观寿司",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ms23el95810414k1n42i7f5vpoal00",
+        "ip_location": "",
+        "liked_count": "88",
+        "collected_count": "80",
+        "comment_count": "4",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/697d7baa000000001a01da22",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "video"
+      },
+      "comments": [
+        {
+          "comment_id": "697db26d0000000005032b1a",
+          "content": "视频中这个是什么软件",
+          "create_time": 1769845357000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "697d815700000000060332b9",
+          "content": "请问用到哪些网站呀",
+          "create_time": 1769832792000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 2,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:19:30.528Z"
+  }
+}

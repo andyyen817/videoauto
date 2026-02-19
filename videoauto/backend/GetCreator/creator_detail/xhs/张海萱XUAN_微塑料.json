@@ -1,0 +1,64 @@
+{
+  "creator_info": {
+    "user_id": "5ba7545951e8420001431b6d",
+    "nickname": "张海萱XUAN",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31h2dmejf3c004b4fmra5i6rd7cj9oj0?imageView2/2/w/360/format/webp",
+    "description": "🏫\n25fall· UCL· Design for Performance and Interaction \n西安美术学院-本科视传\n- ENFJ-爱好很多，想法也很多：）\n合作私信",
+    "follows": 239,
+    "fans": 2853,
+    "interaction": 34440,
+    "notes_count": 1,
+    "tags": [
+      {
+        "tagType": "info",
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "name": "23岁"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T12:59:37.008Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "67d41301000000001c00f604",
+        "title": "食物中的微塑料-互动装置",
+        "desc": "合成晚餐：提醒人们注意食品中的微塑料的互动艺术装置\n[星R]项目介绍\n人类生产出大量的塑料制品，殊不知，塑料又通过各种途径危害着人类，甚至进入我们的日常饮食中。据调查，在美国，每人每年仅从食物中就会摄入超过五万个微塑料颗粒。但是人们对于微塑料的重视程度不够，甚至有大部分的人并不了解这件事，调查研究也不多。\n\t\n[星R]此项目拟造了一次“塑料盛宴”，将食物直接做成塑料制品，[星R]用于警醒并提升人们对于食物中微塑料的意识。\n\t\n人们会被香味吸引来并与装置进行互动\n当拿起叉子时，蛋糕盘会开始转动，以便人们观察。\n当用刀切蛋糕的时候，装置会慢慢变成食物腐烂或变质的颜色。\n\t\n原创作品[萌萌哒R] 请勿抄袭[萌萌哒R]搬运请注明作者[萌萌哒R]有问题可以随时联系我[萌萌哒R]\n\t\n#食物中的微塑料[话题]# #微塑料[话题]# #交互设计[话题]# #微塑料污染[话题]# #食物污染[话题]# #装置艺术[话题]##互动装置[话题]#  #Blender渲染[话题]# #留学作品集[话题]# #环保[话题]#",
+        "create_time": 1741951745000,
+        "user_id": "5ba7545951e8420001431b6d",
+        "nickname": "张海萱XUAN",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31h2dmejf3c004b4fmra5i6rd7cj9oj0",
+        "ip_location": "",
+        "liked_count": "84",
+        "collected_count": "45",
+        "comment_count": "2",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/67d41301000000001c00f604",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "video"
+      },
+      "comments": [
+        {
+          "comment_id": "67d5ab7e0000000018029a48",
+          "content": "小姑你自己配音的吗[哇R]",
+          "create_time": 1742056319000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "陕西",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 1,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T12:59:37.008Z"
+  }
+}

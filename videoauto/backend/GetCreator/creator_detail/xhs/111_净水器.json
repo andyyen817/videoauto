@@ -1,0 +1,273 @@
+{
+  "creator_info": {
+    "user_id": "5d3a4fe00000000010030a76",
+    "nickname": "111",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31m9ujgkdl8005n9q9vg462jmht8r3ko?imageView2/2/w/360/format/webp",
+    "description": "边读博，边装修，边带娃",
+    "follows": 238,
+    "fans": 1138,
+    "interaction": 11120,
+    "notes_count": 1,
+    "tags": [
+      {
+        "tagType": "info",
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-male-v1.png",
+        "name": "30岁"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "净水器",
+    "collected_at": "2026-01-25T19:21:00.249Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "68cfaa08000000000e00f2f2",
+        "title": "全网最顶配的diy净水器来了",
+        "desc": "之前被安利了一个3联雅德拉斯防菌净水器，结果发现tds从220降到了190[笑哭R]虽然商家说这个水已经没有有害物质，但是这剩下的TDS到底包含什么，谁都说不清楚。看了一下还是需要RO膜来过滤，有RO膜那就需要增压泵和一系列的电路，于是就开始自己diy净水器了。因为是自用的，所以配件我都买的最好的[笑哭R]有需求的可以参考，当然也有平替版。\n净水连接图我从其他博主那弄了一张，见图3。用的无电脑板，相对于更稳定些，并且使用纯水洗膜的方式来保证零陈水和保护RO膜。\n配件如下:\n接头，止逆阀，净水管，球阀：John guest 。净水配件的天花板。这玩意真的很贵，因为到处都找不到渠道。所有的配件见图5。光这些接头就要900左右[笑哭R]平替产品 DM或者中荷 100到200就可以解决。\n减压阀：菘泉。3分，40psi的。这玩意都出口到美国德国了。价格30\n3联滤瓶：雅德拉斯 目前质量强度最好的滤瓶，灰色版的还防菌。滤芯分别是pp➕超滤活性炭复合➕颗粒活性炭。价格400到500左右[笑哭R]平替沛毅菘泉都还不错。\nRO膜壳：本来想买雅德拉斯的，结果他家只有3013的，配不上我的3012杜邦500g，所以就还是菘泉的，溢泰也不错。价格55\nRO膜：500g进口杜邦膜。没得说这个效果。脱盐率97以上，我现在tds就5左右。价格350\n高低压开关：这玩意没什么科技含量，科博和松泉都行，一个18。\n增压泵：aquatec 5800。美国专门做ro膜泵的品牌。声音是真丝滑。我买的是国内组装的，当然也有进口，不过价格可能就要翻倍了。现在pdd还有卖 160左右。\n电磁阀：高频的开合需求，还必须要保证密封。Burkert属于水用电磁伐的天花板，全进口且基本都是用于医疗行业。进水电磁阀型号141199，阀体全是316L不锈钢的，有饮用水认证。闲鱼被我淘到新的[暗中观察R]100➕解决，原价422美元。废水电磁阀型号322523，常开，150到手，原价也是200美元。当然了 平替就是科博的10多块搞定。\n后置炭棒:omnipure-t33，后置碳鼻祖，亚马逊300左右，闲鱼60。\n压力罐：主要是用于纯水洗膜的，不能太大。1.5g光跃完全够用了，50。\n废水比：DM 图9，质量很好且随意调节流量。这玩意可能全网就我第一个用吧，厂家刚研发出来我就去要了一个。\n成本都需要2000左右[暗中观察R]不过配件换成平替的也就1000以下，吊打市面上的机器。",
+        "create_time": 1758439944000,
+        "user_id": "5d3a4fe00000000010030a76",
+        "nickname": "111",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31m9ujgkdl8005n9q9vg462jmht8r3ko",
+        "ip_location": "",
+        "liked_count": "2118",
+        "collected_count": "2609",
+        "comment_count": "290",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/68cfaa08000000000e00f2f2",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "68d6ae9b000000000a00ed56",
+          "content": "最近太忙了。等有空的时候我发一个详细清单哈[笑哭R]目前只有截图。不着急的画可以等一下",
+          "create_time": 1758899868000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "贵州",
+          "like_count": "13",
+          "sub_comment_count": "4"
+        },
+        {
+          "comment_id": "68d22845000000003000cc75",
+          "content": "500G，可以不用后面的储水桶",
+          "create_time": 1758603333000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "2",
+          "sub_comment_count": "17"
+        },
+        {
+          "comment_id": "68d012740000000001012c27",
+          "content": "做为一个净水爱好者也是从业者，家用完全没有必要这么配 DIY一千足矣 效果完全一样 用的寿命也几乎一样 一台净水器基本10年左右 保养好一点15年左右寿命",
+          "create_time": 1758466676000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖南",
+          "like_count": "10",
+          "sub_comment_count": "6"
+        },
+        {
+          "comment_id": "691aa4ff0000000038028289",
+          "content": "不懂就问：三级滤芯后怎么还装了个4分三通和龙头啊",
+          "create_time": 1763353856000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "河南",
+          "like_count": "1",
+          "sub_comment_count": "8"
+        },
+        {
+          "comment_id": "68d005c000000000300220d4",
+          "content": "这个瓶真不咋地，过几年就漏水，塑料都裂了",
+          "create_time": 1758463425000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "山东",
+          "like_count": "1",
+          "sub_comment_count": "5"
+        },
+        {
+          "comment_id": "68d633770000000001002fa6",
+          "content": "丧尸爆发了你这个就是影视中的救命水[笑哭R]",
+          "create_time": 1758868344000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "新加坡",
+          "like_count": "4",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "69054579000000003300dba3",
+          "content": "请教一个问题，你家前置过滤有已经有超滤了，为什么还需要三联瓶？",
+          "create_time": 1761953146000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖北",
+          "like_count": "0",
+          "sub_comment_count": "4"
+        },
+        {
+          "comment_id": "68d00f8d000000000a0089a9",
+          "content": "压力桶应该用崧泉的[抠鼻R]",
+          "create_time": 1758465934000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广西",
+          "like_count": "0",
+          "sub_comment_count": "4"
+        },
+        {
+          "comment_id": "68d7cec20000000004012d57",
+          "content": "能不能做一个进水口的那种DIY的那种前置过滤器？",
+          "create_time": 1758973634000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "湖南",
+          "like_count": "3",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "696330df00000000140354b3",
+          "content": "这个泵搜出来的都是3000块钱的，没有160的[惊恐R]",
+          "create_time": 1768108255000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "辽宁",
+          "like_count": "0",
+          "sub_comment_count": "3"
+        },
+        {
+          "comment_id": "6971b56d000000000f00e722",
+          "content": "请问最大水通量就500g吗",
+          "create_time": 1769059694000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "四川",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "696b2d87000000000800e633",
+          "content": "亲，如果以上配置不用压力桶可以不？出水慢可以接受到",
+          "create_time": 1768631687000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "1"
+        },
+        {
+          "comment_id": "696b0e2e000000000600b8c4",
+          "content": "楼主帮淘两个电磁阀吧[害羞R]",
+          "create_time": 1768623662000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广西",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "69698f36000000001900117d",
+          "content": "这个压力表是不是想看哪里的压力接哪里？没有固定的位置？",
+          "create_time": 1768525623000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "河南",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "69685bf600000000190031fd",
+          "content": "这个有废水的吗？",
+          "create_time": 1768446966000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "6967bd11000000000601ce01",
+          "content": "[捂脸R]小白不懂，问一下，不锈钢的滤瓶会不会更顶？",
+          "create_time": 1768406290000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "695ee93f000000001d00ddb9",
+          "content": "你这玩意组装起来成本多少啊，我看那三联滤瓶就卖三千多了[笑哭R]",
+          "create_time": 1767827776000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "山东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        },
+        {
+          "comment_id": "6958f6b3000000001602095c",
+          "content": "请问洁臣那个400g成品机器用料咋样啊，有您这个好吗。我看JD卖五千多 咸鱼或者tb卖3000多。",
+          "create_time": 1767438003000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "山东",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "69567a42000000001702d297",
+          "content": "你这个设计，满水停机后，进水电磁阀闭合了，但是压力桶会继续给膜加压，纯水停了，废水会一直流出，然后压力桶压力减小，机器启动…… 反复，会导致机器频繁启动的吧[doge]",
+          "create_time": 1767275074000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "江苏",
+          "like_count": "0",
+          "sub_comment_count": "2"
+        },
+        {
+          "comment_id": "694e92a000000000050397f1",
+          "content": "[扶墙R][扶墙R][扶墙R]图3看得我头大....好难受 有没有课代表帮帮我",
+          "create_time": 1766757025000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "广东",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 20,
+    "total_media_files": 0,
+    "collected_at": "2026-01-25T19:21:00.249Z"
+  }
+}

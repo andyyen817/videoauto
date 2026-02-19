@@ -1,0 +1,63 @@
+{
+  "creator_info": {
+    "user_id": "691ab814000000003002fad9",
+    "nickname": "Hybird新混合交互设计",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ovpfufu140g5q8qn0ac5ump9evep8o?imageView2/2/w/360/format/webp",
+    "description": "还没有简介",
+    "follows": 5,
+    "fans": 248,
+    "interaction": 1523,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "微塑料",
+    "collected_at": "2026-02-01T02:54:51.329Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "6926ce72000000001e012d98",
+        "title": "设计分享 ｜ 为微塑料时代设计的人体滤芯",
+        "desc": "在微塑料已经渗入空气、饮用水、食物链甚至人体血液的时代背景下，人类正面临着无法自主排除塑料毒素的困境。“第79个器官”由设计师 Odette Dierkx 提出，设想在塑料泛滥的 2110 年，人类或许需要一个由真菌构成的假体器官来帮助分解体内的微塑料。该装置以平菇菌丝体为核心，通过释放酶来降解塑料，并以圆顶胶囊状结构附着在下腹部，像一个活体滤芯般进行生物修复。其顶部的观察窗口还能让用户直接看到被过滤出的微塑料与被分解的过程，使内部的排毒行为变得可感知、可视化。\n\t\n✨此设计不仅是对微塑料危机的回应，更是对未来人类生存处境的深层反思。当微塑料成为无法逃避的环境残留，并开始在人体内部逐渐累积时，这个设计以一种极端但具象的方式提醒我们：环境污染最终会回到人类自身。\n\t\n✨通过将真菌、生物修复和假体设计结合，该项目让“排毒器官”从科幻概念变为可想象的未来情境。此外，该设计共有三个版本，分别代表这个充斥着塑料的未来世界中的不同社会群体：\n\t\n第一个是透明的工厂模型，旨在展示其内部机械结构，设想由一位以捕捞受塑料污染的鱼类为生的日本渔民佩戴。第二个是黑色的、有裂纹的版本，由一位肯尼亚的拾荒者佩戴，象征着过度暴露于塑料垃圾、灰尘和有毒化学物质。第三个是一个粉色的定制器官，由一位出生时体内就含有微塑料的德国小女孩佩戴。\n\t\n✨该最终指向的，是对全球微塑料危机的警示——这一正悄然侵蚀人类健康的隐性灾难，已与出生缺陷、生育能力下降、癌症与免疫系统减弱等风险紧密相连。\n\t\nBy Odette Dierkx\n\t\n#可持续性设计[话题]# #创意设计[话题]# #设计灵感[话题]# #交互设计[话题]# #交互[话题]# #作品集案例[话题]# #用户体验[话题]# #思辨设计[话题]# #艺术留学作品集[话题]# #值得被看见的设计[话题]#",
+        "create_time": 1764150898000,
+        "user_id": "691ab814000000003002fad9",
+        "nickname": "Hybird新混合交互设计",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31ovpfufu140g5q8qn0ac5ump9evep8o",
+        "ip_location": "",
+        "liked_count": "19",
+        "collected_count": "6",
+        "comment_count": "1",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/6926ce72000000001e012d98",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [
+        {
+          "comment_id": "69285891000000001502da8c",
+          "content": "支持[点赞R]",
+          "create_time": 1764251794000,
+          "user_id": "",
+          "nickname": "",
+          "avatar": "",
+          "ip_location": "北京",
+          "like_count": "0",
+          "sub_comment_count": "0"
+        }
+      ],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 1,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:54:51.329Z"
+  }
+}

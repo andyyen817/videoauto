@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py:*)",
+      "Bash(conda env:*)",
+      "Bash(\"/c/Users/DELL/AppData/Local/Programs/Python/Python310/python.exe\" -c \"import paddle; print\\(''paddle:'', paddle.__version__\\)\")",
+      "Bash(\"/c/Users/DELL/Desktop/AIVIDEO/Python311/python.exe\" -c \"import paddle; print\\(''paddle:'', paddle.__version__\\)\")",
+      "Bash(\"/c/Users/DELL/AppData/Local/Programs/Python/Python310/python.exe\" -c \"import paddlespeech; print\\(''paddlespeech ok''\\)\")",
+      "Bash(\"/c/Users/DELL/AppData/Local/Programs/Python/Python310/python.exe\" -c \"from paddlespeech.t2s.frontend.mix_frontend import MixFrontend; print\\(''MixFrontend ok''\\)\")",
+      "Bash(du:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git rm:*)",
+      "Bash(git reset:*)"
+    ]
+  }
+}

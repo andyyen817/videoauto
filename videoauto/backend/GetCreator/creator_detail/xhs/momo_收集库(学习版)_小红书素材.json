@@ -1,0 +1,51 @@
+{
+  "creator_info": {
+    "user_id": "612dfdc70000000001009878",
+    "nickname": "momo 收集库(学习版)",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31be5mqa1mo6g5o9dvn3g963oertqqd8?imageView2/2/w/360/format/webp",
+    "description": "坚持每天进步一点点【每日收集】",
+    "follows": 774,
+    "fans": 27,
+    "interaction": 244,
+    "notes_count": 1,
+    "tags": [
+      {
+        "icon": "http://ci.xiaohongshu.com/icons/user/gender-female-v1.png",
+        "tagType": "info"
+      }
+    ],
+    "platform": "xiaohongshu",
+    "search_keyword": "小红书素材",
+    "collected_at": "2026-02-01T02:18:48.349Z"
+  },
+  "posts": [
+    {
+      "post_info": {
+        "post_id": "697e092c000000000a032f91",
+        "title": "2026设计灵感收集|小红书风格长图 No.01",
+        "desc": "小红书风格长图设计，灵感洗眼学习，每天进步一点点!\n素材来源设计灵感美学素材分享，提升审美和版式设计版权归属于原作者/图片来源于网络/侵删\n#板式设计[话题]# #品牌设计[话题]#  #海报设计[话题]#  #海报分享[话题]#  #海报素材[话题]# #长图设计[话题]#   #灵感积累[话题]#",
+        "create_time": 1769867564000,
+        "user_id": "612dfdc70000000001009878",
+        "nickname": "momo 收集库(学习版)",
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31be5mqa1mo6g5o9dvn3g963oertqqd8",
+        "ip_location": "",
+        "liked_count": "17",
+        "collected_count": "25",
+        "comment_count": "0",
+        "share_count": 0,
+        "note_url": "https://www.xiaohongshu.com/explore/697e092c000000000a032f91",
+        "tags": [],
+        "platform": "xiaohongshu",
+        "type": "normal"
+      },
+      "comments": [],
+      "media_files": []
+    }
+  ],
+  "summary": {
+    "total_posts": 1,
+    "total_comments": 0,
+    "total_media_files": 0,
+    "collected_at": "2026-02-01T02:18:48.349Z"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-01-04T10:21:22.118Z",
+  "items": [
+    {
+      "id": "seg_1767521407391_001",
+      "sourceVideo": "video_1767521159426.mp4",
+      "path": "data\\projects\\微塑料v3\\segments\\seg_1767521407391_001.mp4",
+      "thumbnail": "/api/library/thumbnail?path=data%5Cprojects%5C%E5%BE%AE%E5%A1%91%E6%96%99v3%5Cthumbnails%5Cseg_1767521407391_001.jpg",
+      "startTime": 120,
+      "endTime": 121.5,
+      "duration": 1.5,
+      "label": "新闻报道",
+      "description": "画面展示正在测量轮胎气压，旁白提到降低微塑胶对人体的危害。",
+      "confidence": 0.95,
+      "analyzedBy": "gemini",
+      "createdAt": "2026-01-04T10:10:09.167Z"
+    },
+    {
+      "id": "seg_1767521407391_002",
+      "sourceVideo": "video_1767521159426.mp4",
+      "path": "data\\projects\\微塑料v3\\segments\\seg_1767521407391_002.mp4",
+      "thumbnail": "/api/library/thumbnail?path=data%5Cprojects%5C%E5%BE%AE%E5%A1%91%E6%96%99v3%5Cthumbnails%5Cseg_1767521407391_002.jpg",
+      "startTime": 121.5,
+      "endTime": 123.6,
+      "duration": 2.1,
+      "label": "新闻报道",
+      "description": "画面展示堆叠的废弃塑料瓶，最后出现编导信息，完成新闻播报。",
+      "confidence": 0.95,
+      "analyzedBy": "gemini",
+      "createdAt": "2026-01-04T10:10:10.613Z"
+    },
+    {
+      "id": "seg_1767522077495_001",
+      "sourceVideo": "video_1767521163559.mp4",
+      "path": "data\\projects\\微塑料v3\\segments\\seg_1767522077495_001.mp4",
+      "thumbnail": "/api/library/thumbnail?path=data%5Cprojects%5C%E5%BE%AE%E5%A1%91%E6%96%99v3%5Cthumbnails%5Cseg_1767522077495_001.jpg",
+      "startTime": 120,
+      "endTime": 122.5,
+      "duration": 2.5,
+      "label": "科普讲解",
+      "description": "呼吁观众分享视频，共同守护健康，远离微塑料侵害。",
+      "confidence": 0.95,
+      "analyzedBy": "gemini",
+      "createdAt": "2026-01-04T10:21:19.487Z"
+    },
+    {
+      "id": "seg_1767522077495_002",
+      "sourceVideo": "video_1767521163559.mp4",
+      "path": "data\\projects\\微塑料v3\\segments\\seg_1767522077495_002.mp4",
+      "thumbnail": "/api/library/thumbnail?path=data%5Cprojects%5C%E5%BE%AE%E5%A1%91%E6%96%99v3%5Cthumbnails%5Cseg_1767522077495_002.jpg",
+      "startTime": 122.5,
+      "endTime": 128.5,
+      "duration": 6,
+      "label": "真人出镜",
+      "description": "创始人自我介绍并引导关注，结束视频。",
+      "confidence": 0.95,
+      "analyzedBy": "gemini",
+      "createdAt": "2026-01-04T10:21:22.113Z"
+    }
+  ]
+}

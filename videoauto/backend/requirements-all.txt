@@ -1,0 +1,126 @@
+# ========================================
+# Video Materials AutoGEN Workstation - Complete Python Dependencies
+# ========================================
+# Installation: pip install -r requirements-all.txt
+# ⚠️ Important: Install numpy<2.0 first for PaddleSpeech compatibility
+
+# ==================== Core Frameworks ====================
+# Web service framework
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# MCP (Model Context Protocol)
+fastmcp>=2.0.0
+
+# ==================== Numerical Computing ====================
+# ⚠️ NumPy must be <2.0 for PaddleSpeech compatibility
+numpy>=1.24.0,<2.0
+
+# ==================== AI Models ====================
+# PyTorch (choose CPU or GPU version based on your system)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# CLIP model
+openai-clip==1.0.1
+
+# Whisper speech recognition (faster-whisper recommended)
+faster-whisper>=0.10.0
+
+# ==================== Video Processing ====================
+# FFmpeg Python binding
+ffmpeg-python==0.2.0
+
+# MoviePy video editing
+moviepy==1.0.3
+
+# OpenCV computer vision
+opencv-python==4.8.1.78
+
+# Scene detection
+scenedetect[opencv]==0.6.2
+
+# ==================== Image Processing ====================
+# Pillow image library
+Pillow>=10.0.0
+
+# ==================== Text Processing ====================
+# Chinese word segmentation
+jieba==0.42.1
+
+# ==================== Network Requests ====================
+# Synchronous requests
+requests>=2.31.0
+
+# Asynchronous requests
+aiohttp>=3.9.0
+httpx>=0.25.0
+
+# ==================== Data Processing ====================
+# YAML configuration files
+PyYAML>=6.0.1
+
+# Data validation
+pydantic>=2.5.0
+
+# Data analysis
+pandas>=2.0.0
+
+# ==================== Security & Encryption ====================
+cryptography>=41.0.0
+pycryptodome>=3.19.0
+
+# ==================== Environment & Configuration ====================
+python-dotenv>=1.0.0
+
+# ==================== Utilities ====================
+# Progress bar
+tqdm>=4.66.0
+
+# Logging
+loguru>=0.7.2
+
+# Task scheduling
+apscheduler>=3.10.0
+
+# Browser automation (for PyCaps and XHS toolkit)
+# Note: Playwright browsers need separate installation
+# Run: npx playwright install chromium
+# Or: python -m playwright install chromium
+selenium>=4.15.0
+playwright>=1.40.0
+
+# ==================== Development & Testing ====================
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+
+# ==================== Optional Dependencies ====================
+# PyCaps dynamic subtitles (install separately if needed)
+# pip install "pycaps[all] @ git+https://github.com/francozanardi/pycaps.git"
+# playwright install chromium
+
+# ==================== Installation Instructions ====================
+# 1. Recommended: Use virtual environment
+#    python -m venv venv
+#    source venv/bin/activate  # Linux/Mac
+#    venv\Scripts\activate     # Windows
+#
+# 2. Install NumPy first:
+#    pip install "numpy<2.0"
+#
+# 3. Install other dependencies:
+#    pip install -r requirements-all.txt
+#
+# 4. PyTorch GPU version (optional):
+#    CUDA 11.8: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#    CUDA 12.1: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# 5. China mirror acceleration (optional):
+#    pip install -r requirements-all.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+#
+# 6. Install Playwright browsers:
+#    npx playwright install chromium
+#    # Or: python -m playwright install chromium

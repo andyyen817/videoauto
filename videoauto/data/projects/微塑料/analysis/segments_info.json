@@ -1,0 +1,205 @@
+{
+  "videoPath": "data\\projects\\微塑料\\uploads\\source_video.mp4",
+  "totalDuration": 190.473288,
+  "threshold": 27,
+  "segments": [
+    {
+      "id": 1,
+      "path": "data\\projects\\微塑料\\segments\\segment_001.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_001_thumb.jpg",
+      "startTime": 0,
+      "endTime": 3.933,
+      "duration": 3.933,
+      "keyframeAligned": true
+    },
+    {
+      "id": 2,
+      "path": "data\\projects\\微塑料\\segments\\segment_002.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_002_thumb.jpg",
+      "startTime": 5.233,
+      "endTime": 8,
+      "duration": 2.767,
+      "keyframeAligned": true
+    },
+    {
+      "id": 3,
+      "path": "data\\projects\\微塑料\\segments\\segment_003.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_003_thumb.jpg",
+      "startTime": 10.5,
+      "endTime": 14.4,
+      "duration": 3.9,
+      "keyframeAligned": true
+    },
+    {
+      "id": 4,
+      "path": "data\\projects\\微塑料\\segments\\segment_004.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_004_thumb.jpg",
+      "startTime": 14.4,
+      "endTime": 18.133,
+      "duration": 3.733,
+      "keyframeAligned": true
+    },
+    {
+      "id": 5,
+      "path": "data\\projects\\微塑料\\segments\\segment_005.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_005_thumb.jpg",
+      "startTime": 18.133,
+      "endTime": 26.1,
+      "duration": 7.967,
+      "keyframeAligned": true
+    },
+    {
+      "id": 6,
+      "path": "data\\projects\\微塑料\\segments\\segment_006.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_006_thumb.jpg",
+      "startTime": 26.1,
+      "endTime": 29.267,
+      "duration": 3.167,
+      "keyframeAligned": true
+    },
+    {
+      "id": 7,
+      "path": "data\\projects\\微塑料\\segments\\segment_007.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_007_thumb.jpg",
+      "startTime": 29.267,
+      "endTime": 32.5,
+      "duration": 3.233,
+      "keyframeAligned": true
+    },
+    {
+      "id": 8,
+      "path": "data\\projects\\微塑料\\segments\\segment_008.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_008_thumb.jpg",
+      "startTime": 33.833,
+      "endTime": 43.7,
+      "duration": 9.867,
+      "keyframeAligned": true
+    },
+    {
+      "id": 9,
+      "path": "data\\projects\\微塑料\\segments\\segment_009.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_009_thumb.jpg",
+      "startTime": 43.7,
+      "endTime": 58.7,
+      "duration": 15,
+      "keyframeAligned": true
+    },
+    {
+      "id": 10,
+      "path": "data\\projects\\微塑料\\segments\\segment_010.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_010_thumb.jpg",
+      "startTime": 61.333,
+      "endTime": 72.1,
+      "duration": 10.767,
+      "keyframeAligned": true
+    },
+    {
+      "id": 11,
+      "path": "data\\projects\\微塑料\\segments\\segment_011.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_011_thumb.jpg",
+      "startTime": 76.067,
+      "endTime": 79.567,
+      "duration": 3.5,
+      "keyframeAligned": true
+    },
+    {
+      "id": 12,
+      "path": "data\\projects\\微塑料\\segments\\segment_012.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_012_thumb.jpg",
+      "startTime": 79.567,
+      "endTime": 82.633,
+      "duration": 3.067,
+      "keyframeAligned": true
+    },
+    {
+      "id": 13,
+      "path": "data\\projects\\微塑料\\segments\\segment_013.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_013_thumb.jpg",
+      "startTime": 82.633,
+      "endTime": 93.067,
+      "duration": 10.433,
+      "keyframeAligned": true
+    },
+    {
+      "id": 14,
+      "path": "data\\projects\\微塑料\\segments\\segment_014.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_014_thumb.jpg",
+      "startTime": 102.433,
+      "endTime": 105.467,
+      "duration": 3.033,
+      "keyframeAligned": true
+    },
+    {
+      "id": 15,
+      "path": "data\\projects\\微塑料\\segments\\segment_015.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_015_thumb.jpg",
+      "startTime": 106.5,
+      "endTime": 110.033,
+      "duration": 3.533,
+      "keyframeAligned": true
+    },
+    {
+      "id": 16,
+      "path": "data\\projects\\微塑料\\segments\\segment_016.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_016_thumb.jpg",
+      "startTime": 114.133,
+      "endTime": 117.7,
+      "duration": 3.567,
+      "keyframeAligned": true
+    },
+    {
+      "id": 17,
+      "path": "data\\projects\\微塑料\\segments\\segment_017.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_017_thumb.jpg",
+      "startTime": 117.7,
+      "endTime": 128.2,
+      "duration": 10.5,
+      "keyframeAligned": true
+    },
+    {
+      "id": 18,
+      "path": "data\\projects\\微塑料\\segments\\segment_018.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_018_thumb.jpg",
+      "startTime": 131.267,
+      "endTime": 141.233,
+      "duration": 9.967,
+      "keyframeAligned": true
+    },
+    {
+      "id": 19,
+      "path": "data\\projects\\微塑料\\segments\\segment_019.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_019_thumb.jpg",
+      "startTime": 146.233,
+      "endTime": 153,
+      "duration": 6.767,
+      "keyframeAligned": true
+    },
+    {
+      "id": 20,
+      "path": "data\\projects\\微塑料\\segments\\segment_020.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_020_thumb.jpg",
+      "startTime": 156.8,
+      "endTime": 171.8,
+      "duration": 15,
+      "keyframeAligned": true
+    },
+    {
+      "id": 21,
+      "path": "data\\projects\\微塑料\\segments\\segment_021.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_021_thumb.jpg",
+      "startTime": 172.467,
+      "endTime": 181.833,
+      "duration": 9.367,
+      "keyframeAligned": true
+    },
+    {
+      "id": 22,
+      "path": "data\\projects\\微塑料\\segments\\segment_022.mp4",
+      "thumbnail": "data\\projects\\微塑料\\segments\\segment_022_thumb.jpg",
+      "startTime": 186.533,
+      "endTime": 190.473,
+      "duration": 3.94,
+      "keyframeAligned": true
+    }
+  ]
+}

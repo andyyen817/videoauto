@@ -1,0 +1,21 @@
+{
+  "name": "xhs-crawler-service",
+  "version": "1.0.0",
+  "description": "小红书爬虫服务模块",
+  "type": "module",
+  "main": "xhs-service.js",
+  "exports": {
+    ".": {
+      "import": "./xhs-service.js"
+    },
+    "./task-manager": {
+      "import": "./xhs-task-manager.js"
+    }
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
